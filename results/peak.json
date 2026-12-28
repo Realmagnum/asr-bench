@@ -1,0 +1,16 @@
+{
+  "empty": {
+    "n": 33,
+    "empty_before": 33,
+    "empty_after": 28,
+    "changed": 5,
+    "median_peak": 0.092681884765625
+  },
+  "control": {
+    "n": 33,
+    "empty_before": 0,
+    "empty_after": 0,
+    "changed": 11,
+    "median_peak": 0.262359619140625
+  }
+}

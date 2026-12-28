@@ -63,13 +63,33 @@ def prepare():
     write(manifest, {f"{i:04}": r[2] for i, r in enumerate(refs)})
 
 
-def tiny(paths):
+def tiny(paths, *, transform=None):
     result = {}
     with sp.Popen(["./tiny"], cwd=base, stdin=sp.PIPE, stdout=sp.PIPE) as p:
         for path in paths:
             data = sp.check_output(
-                ["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-"]
+                [
+                    "ffmpeg",
+                    "-nostdin",
+                    "-v",
+                    "error",
+                    "-i",
+                    path,
+                    "-ar",
+                    "16000",
+                    "-ac",
+                    "1",
+                    "-af",
+                    "aformat=sample_fmts=s16",
+                    "-f",
+                    "f32le",
+                    "-",
+                ]
             )
+            if not data or path.stem in result:
+                raise ValueError("Empty audio or duplicate filename stem")
+            if transform:
+                data = transform(data)
             p.stdin.write(struct.pack("<I", len(data) // 4) + data)
             p.stdin.flush()
             words = []

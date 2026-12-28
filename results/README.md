@@ -7,5 +7,7 @@
 - [dictation.json](dictation.json) — одинаковые ID в декабре, 223 термина. `nov` — повторный подсчёт на ноябрьском срезе с декабрьским словарём; `distance` — расстояние до декабрьской v4 GGUF, даже для `nov`.
 - [fleurs-counts.json](fleurs-counts.json) — по десять чисел на каждую **публичную** фразу. [Порядок и проверка](../docs/guides/reproduce.md).
 - [speed.json](speed.json) — восемь замеров на одном подмножестве. [Единицы](../docs/guides/protocol.md#speed).
+- [fleurs-groups.json](fleurs-groups.json) и [fleurs-slices.json](fleurs-slices.json) — группы публичных фраз, признак цифр, WER и интервалы по текстам. [Пересчитать](../docs/guides/slices.md).
+- [peak.json](peak.json) — агрегаты на 33 пустых и 33 контрольных ответах TinyASR, пик амплитуды относительно полной шкалы. [Интерпретация](../docs/experiments/habr-1125866.md).
 
 Складывать результаты разных снимков словаря нельзя. В таблицах моделей `stock_v4` — GGUF, а `v4_MPS` — ноябрьский прогон PyTorch.

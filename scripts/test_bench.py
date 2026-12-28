@@ -2,13 +2,35 @@ import json
 import re
 import tempfile
 import unittest
+from array import array
 from pathlib import Path
 
 import bench
+import peak
 import report
+import slices
 
 
 class TestBench(unittest.TestCase):
+    def test_clustered_slices(self):
+        meta = report.data("fleurs-groups")
+        self.assertEqual(len(meta), 356)
+        self.assertEqual(len({g for g, _ in meta}), 150)
+        self.assertEqual(sum(flag for _, flag in meta), 40)
+        actual = slices.analyse(meta, report.data("fleurs-counts"))
+        self.assertEqual(actual, report.data("fleurs-slices"))
+
+    def test_peak(self):
+        zero = array("f", [0, 0]).tobytes()
+        self.assertEqual(peak.normalize(zero), (zero, 0))
+        result, maximum = peak.normalize(array("f", [-0.5, 0.25]).tobytes())
+        self.assertEqual(maximum, 0.5)
+        a, b = array("f", result)
+        self.assertAlmostEqual(a, -(10 ** (-3 / 20)))
+        self.assertAlmostEqual(b, -a / 2)
+        self.assertTrue(peak.empty("..."))
+        self.assertFalse(peak.empty("Ёж 2"))
+
     def test_documentation_tree(self):
         root = Path.cwd()
         seen = set()
