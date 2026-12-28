@@ -1,0 +1,13 @@
+*
+!*/
+!/.gitignore
+!/*.md
+!/*.py
+!/tiny.c
+!/requirements.txt
+!/results/*.json
+!/docs/*.md
+!/.github/workflows/check.yml
+/.local/
+/.venv/
+/**/__pycache__/

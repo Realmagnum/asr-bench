@@ -1,0 +1,111 @@
+{
+  "term_e2e": {
+    "items": 1455,
+    "canonical_v3": 87,
+    "canonical_v4": 179,
+    "bad_v3": 589,
+    "bad_v4": 336,
+    "items_with_bad_v3": 521,
+    "items_with_bad_v4": 307,
+    "fixed_events": 81,
+    "regressed_events": 19
+  },
+  "term_raw": {
+    "items": 1455,
+    "canonical_v3": 87,
+    "canonical_v4": 143,
+    "bad_v3": 589,
+    "bad_v4": 344,
+    "items_with_bad_v3": 521,
+    "items_with_bad_v4": 313,
+    "fixed_events": 62,
+    "regressed_events": 18
+  },
+  "term_e2e_short": {
+    "items": 1161,
+    "canonical_v3": 43,
+    "canonical_v4": 102,
+    "bad_v3": 284,
+    "bad_v4": 180,
+    "items_with_bad_v3": 270,
+    "items_with_bad_v4": 174,
+    "fixed_events": 51,
+    "regressed_events": 13
+  },
+  "recordings": 1455,
+  "processed": 1458,
+  "speech_hours": 7.46,
+  "runtime_minutes": 27.8,
+  "quantization_parity": {
+    "items": 25,
+    "identical": 21,
+    "mean_word_distance": 0.0191
+  },
+  "codec_probe": {
+    "aac24_mean": 0.0094,
+    "aac64_mean": 0.0038
+  },
+  "multilingual_v2_sample": {
+    "items": 40,
+    "mean_distance_vs_v4": 0.0721,
+    "identical": 22,
+    "canonical_v4": 5,
+    "canonical_ml": 10
+  },
+  "segmentation": {
+    "chunked": {
+      "words": 3941,
+      "sentences_per_100w": 6.6,
+      "commas_per_100w": 10.81,
+      "seconds_total": 333.1
+    },
+    "hybrid": {
+      "words": 3904,
+      "sentences_per_100w": 6.63,
+      "commas_per_100w": 10.83,
+      "seconds_total": 328.0
+    },
+    "native_default": {
+      "words": 3898,
+      "sentences_per_100w": 17.55,
+      "commas_per_100w": 7.72,
+      "seconds_total": 146.5
+    },
+    "native_tuned": {
+      "words": 3892,
+      "sentences_per_100w": 8.32,
+      "commas_per_100w": 10.35,
+      "seconds_total": 147.1
+    }
+  },
+  "judge": {
+    "chunked": {
+      "mean_score": 3.8,
+      "total_false_breaks": 9,
+      "total_missed_breaks": 13,
+      "total_runons": 2,
+      "wins": 12
+    },
+    "hybrid": {
+      "mean_score": 4.23,
+      "total_false_breaks": 5,
+      "total_missed_breaks": 10,
+      "total_runons": 4,
+      "wins": 19
+    },
+    "native_tuned": {
+      "mean_score": 3.63,
+      "total_false_breaks": 23,
+      "total_missed_breaks": 8,
+      "total_runons": 2,
+      "wins": 15
+    },
+    "native_default": {
+      "mean_score": 2,
+      "total_false_breaks": 102,
+      "total_missed_breaks": 3,
+      "total_runons": 1,
+      "wins": 0
+    }
+  }
+}
