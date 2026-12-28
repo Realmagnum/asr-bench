@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 ALLOWED = re.compile(
-    r"(?:[\w-]+\.(?:md|py)|tiny\.c|requirements\.txt|\.gitignore|docs/[\w-]+\.md|results/[\w-]+\.json|\.github/workflows/check\.yml)"
+    r"(?:[\w-]+\.md|scripts/(?:[\w-]+\.py|tiny\.c|requirements\.txt|README\.md)|\.gitignore|docs/(?:[\w-]+/)*[\w-]+\.md|results/(?:[\w-]+\.json|README\.md)|\.github/workflows/check\.yml)"
 )
 SENSITIVE = re.compile(
     r"/(?:Users|home|private/var)/|\bses_[\w-]{10,}|\b[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}\b|\b(?:ghp_|github_pat_|sk-)[\w-]{12,}|-----BEGIN [A-Z ]*PRIVATE KEY|\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b",

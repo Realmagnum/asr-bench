@@ -2,11 +2,13 @@
 !*/
 !/.gitignore
 !/*.md
-!/*.py
-!/tiny.c
-!/requirements.txt
+!/scripts/*.py
+!/scripts/tiny.c
+!/scripts/requirements.txt
+!/scripts/README.md
+!/results/README.md
 !/results/*.json
-!/docs/*.md
+!/docs/**/*.md
 !/.github/workflows/check.yml
 /.local/
 /.venv/

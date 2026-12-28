@@ -1,0 +1,142 @@
+{
+  "segmentation20": {
+    "chunked": {
+      "files": 20,
+      "words": 1494,
+      "sentences_per_100w": 5.89,
+      "commas_per_100w": 11.45,
+      "midcaps_per_100w": 3.82,
+      "canonical_per_1000w": 12.72,
+      "bad_per_1000w": 7.36,
+      "seconds_total": 136.1
+    },
+    "native_default": {
+      "files": 20,
+      "words": 1494,
+      "sentences_per_100w": 19.01,
+      "commas_per_100w": 8.57,
+      "midcaps_per_100w": 4.95,
+      "canonical_per_1000w": 7.36,
+      "bad_per_1000w": 8.03,
+      "seconds_total": 72.2
+    },
+    "native_tuned": {
+      "files": 20,
+      "words": 1463,
+      "sentences_per_100w": 9.23,
+      "commas_per_100w": 11.41,
+      "midcaps_per_100w": 3.96,
+      "canonical_per_1000w": 12.99,
+      "bad_per_1000w": 5.47,
+      "seconds_total": 75.1
+    },
+    "hybrid": {
+      "files": 20,
+      "words": 1477,
+      "sentences_per_100w": 6.23,
+      "commas_per_100w": 11.58,
+      "midcaps_per_100w": 3.52,
+      "canonical_per_1000w": 12.19,
+      "bad_per_1000w": 7.45,
+      "seconds_total": 124.2
+    }
+  },
+  "judge30": {
+    "chunked_vs_native_tuned": {
+      "wins": 12,
+      "losses": 10,
+      "ties": 8
+    },
+    "hybrid_vs_native_tuned": {
+      "wins": 15,
+      "losses": 9,
+      "ties": 6
+    },
+    "chunked_vs_hybrid": {
+      "wins": 6,
+      "losses": 13,
+      "ties": 11
+    }
+  },
+  "weak_reference": {
+    "items": 1455,
+    "v3_raw_vs_final": 0.0367,
+    "v4_e2e_vs_final": 0.1402
+  },
+  "by_length": {
+    "short_le_26s": {
+      "v4": {
+        "items": 1161,
+        "words": 14583,
+        "sentence_marks_per_100w": 9.67,
+        "commas_per_100w": 8.66,
+        "mid_sentence_caps_per_100w": 3.39
+      },
+      "v3": {
+        "sentence_marks_per_100w": 10.45,
+        "commas_per_100w": 8.9
+      }
+    },
+    "long_gt_30s": {
+      "v4": {
+        "items": 223,
+        "words": 12917,
+        "sentence_marks_per_100w": 17.43,
+        "commas_per_100w": 8.33,
+        "mid_sentence_caps_per_100w": 4.41
+      },
+      "v3": {
+        "sentence_marks_per_100w": 8.16,
+        "commas_per_100w": 10.91
+      }
+    }
+  },
+  "terms96": {
+    "stock_v4": {
+      "words": 38416,
+      "canonical_hits": 195,
+      "canonical_per_1000w": 5.08,
+      "translit_errors": 394,
+      "translit_errors_per_1000w": 10.26,
+      "items_with_terms": 411,
+      "items_with_canonical": 151,
+      "items_with_error": 298,
+      "unique_terms_canonical": 46,
+      "unique_terms_with_error": 57
+    },
+    "dev": {
+      "words": 38351,
+      "canonical_hits": 336,
+      "canonical_per_1000w": 8.76,
+      "translit_errors": 306,
+      "translit_errors_per_1000w": 7.98,
+      "items_with_terms": 441,
+      "items_with_canonical": 251,
+      "items_with_error": 239,
+      "unique_terms_canonical": 53,
+      "unique_terms_with_error": 43
+    },
+    "dev10k": {
+      "words": 38272,
+      "canonical_hits": 333,
+      "canonical_per_1000w": 8.7,
+      "translit_errors": 277,
+      "translit_errors_per_1000w": 7.24,
+      "items_with_terms": 428,
+      "items_with_canonical": 249,
+      "items_with_error": 225,
+      "unique_terms_canonical": 57,
+      "unique_terms_with_error": 46
+    }
+  },
+  "chunker_ab": {
+    "words": 1494,
+    "marks": 88,
+    "seconds": 136.1
+  },
+  "chunker_ab_fp32": {
+    "words": 1500,
+    "marks": 92,
+    "seconds": 764.5
+  }
+}

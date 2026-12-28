@@ -17,7 +17,7 @@ def render():
     speed = data("speed")
     lines = [
         "# Результаты · 14–28 декабря 2026",
-        "[Обзор](README.md) · [Протокол](docs/protocol.md) · [История](docs/history.md)",
+        "[Обзор](README.md) · [Протокол](docs/guides/protocol.md) · [История](docs/history.md) · [Разбор результатов](docs/experiments/README.md)",
         "## 1 · Чтение с эталоном — FLEURS ru_ru dev",
         "356 фраз · 6 501 слово · 39 276 символов без пробелов. WER, CER и F1 в процентах. Точные фразы сравниваются после нормализации.",
     ]
@@ -153,7 +153,7 @@ def render():
         map(performance, ["v4", "Dev", "Dev-10K", "TinyASR"]),
     )
     lines.append(
-        "TinyASR: архив ASR 33,4 МБ, распакованные веса с VAD 40,46 МБ. RSS измеряет весь процесс, без отдельного учёта GPU. Значения p50/p95 из разных внутренних таймеров. Кэш влияет на старт. [Как интерпретировать](docs/protocol.md)."
+        "TinyASR: архив ASR 33,4 МБ, распакованные веса с VAD 40,46 МБ. RSS измеряет весь процесс, без отдельного учёта GPU. Значения p50/p95 из разных внутренних таймеров. Кэш влияет на старт. [Как интерпретировать](docs/guides/protocol.md#speed)."
     )
     return "\n".join(lines) + "\n"
 
