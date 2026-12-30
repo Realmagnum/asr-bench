@@ -63,29 +63,33 @@ def prepare():
     write(manifest, {f"{i:04}": r[2] for i, r in enumerate(refs)})
 
 
-def tiny(paths, *, transform=None):
+def pcm(path):
+    return sp.check_output(
+        [
+            "ffmpeg",
+            "-nostdin",
+            "-v",
+            "error",
+            "-i",
+            path,
+            "-ar",
+            "16000",
+            "-ac",
+            "1",
+            "-af",
+            "aformat=sample_fmts=s16",
+            "-f",
+            "f32le",
+            "-",
+        ]
+    )
+
+
+def tiny(paths, *, transform=None, runtime=base):
     result = {}
-    with sp.Popen(["./tiny"], cwd=base, stdin=sp.PIPE, stdout=sp.PIPE) as p:
+    with sp.Popen(["./tiny"], cwd=runtime, stdin=sp.PIPE, stdout=sp.PIPE) as p:
         for path in paths:
-            data = sp.check_output(
-                [
-                    "ffmpeg",
-                    "-nostdin",
-                    "-v",
-                    "error",
-                    "-i",
-                    path,
-                    "-ar",
-                    "16000",
-                    "-ac",
-                    "1",
-                    "-af",
-                    "aformat=sample_fmts=s16",
-                    "-f",
-                    "f32le",
-                    "-",
-                ]
-            )
+            data = pcm(path)
             if not data or path.stem in result:
                 raise ValueError("Empty audio or duplicate filename stem")
             if transform:
@@ -143,6 +147,12 @@ if __name__ == "__main__":
     cli.add_argument("action", choices=["prepare", "tiny", "giga"])
     cli.add_argument("--cli", default="transcribe-cli")
     cli.add_argument("--model")
+    cli.add_argument(
+        "--runtime",
+        type=Path,
+        default=base,
+        help="TinyASR binary and weights directory",
+    )
     cli.add_argument("--out", default="hyp.jsonl")
     args = cli.parse_args()
     if args.action == "prepare":
@@ -157,7 +167,9 @@ if __name__ == "__main__":
         paths = [base / (k + ".wav") for k in sorted(ref)]
         start = time.monotonic()
         hyp = (
-            tiny(paths) if args.action == "tiny" else giga(paths, args.cli, args.model)
+            tiny(paths, runtime=args.runtime)
+            if args.action == "tiny"
+            else giga(paths, args.cli, args.model)
         )
         elapsed = time.monotonic() - start
         result = summarize(score(ref, hyp))

@@ -35,7 +35,11 @@ def interval(groups):
     return [values[250], values[9749]]
 
 
-def analyse(meta, models):
+def analyse(
+    meta,
+    models,
+    comparisons=(("TinyASR", "stock_v4"), ("TinyASR", "dev"), ("dev", "stock_v4")),
+):
     result = {"digits": {}, "intervals": {}}
     groups = {}
     for i, (group, flag) in enumerate(meta):
@@ -55,7 +59,7 @@ def analyse(meta, models):
                 "errors": errors,
                 "wer": 100 * errors / words,
             }
-    for a, b in [("TinyASR", "stock_v4"), ("TinyASR", "dev"), ("dev", "stock_v4")]:
+    for a, b in comparisons:
         x, y = models[a], models[b]
         if any(i[0] != j[0] for i, j in zip(x, y, strict=True)):
             raise ValueError("Reference lengths differ")

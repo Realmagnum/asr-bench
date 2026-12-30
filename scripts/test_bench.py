@@ -8,10 +8,79 @@ from pathlib import Path
 import bench
 import peak
 import report
+import ru_it
 import slices
 
 
 class TestBench(unittest.TestCase):
+    def test_ru_it_public(self):
+        series = report.data("ru-it-public")
+        rows = series.pop("rows")
+        self.assertEqual(len(rows), 356)
+        self.assertEqual(ru_it.public(rows), series)
+
+    def test_ru_it_pairs(self):
+        rows = [
+            {"sec": 26, "text": ""},
+            {"sec": 30, "text": "Demo"},
+            {"sec": 31, "text": "демо"},
+        ]
+        terms = [{"canonical": "Demo", "patterns": ["демо"]}]
+        result = ru_it.compare(
+            rows, ["a", "b", "c"], {"a": "Demo Demo", "b": "", "c": "Demo"}, terms
+        )
+        self.assertEqual(result["short"]["changes"]["recovered"], 1)
+        self.assertEqual(result["long"]["stock"]["patterns"], 1)
+        self.assertEqual(result["all"]["changes"]["lost"], 1)
+        self.assertEqual(result["all"]["RU_IT"]["distinct"], 1)
+        self.assertEqual(result["all"]["RU_IT"]["canon"], 3)
+        duplicate = ru_it.compare(
+            rows, ["a", "b", "c"], {"a": "Demo", "b": "", "c": ""}, terms * 2
+        )["all"]
+        self.assertEqual(duplicate["RU_IT"]["canon"], 2)
+        self.assertEqual(duplicate["RU_IT"]["distinct"], 1)
+        self.assertEqual(duplicate["changes"]["ruItDedup"], 1)
+        self.assertEqual(
+            ru_it.dedup({"a": "Demo"}, terms * 2), {"n": 1, "canon": 2, "dedup": 1}
+        )
+        with self.assertRaises(ValueError):
+            ru_it.compare(rows, ["a", "b", "c"], {}, terms)
+
+    def test_ru_it_archive(self):
+        series = report.data("ru-it-dictation")
+        historical = report.data("dictation")
+        baseline = report.data("ru-it-baselines")
+        for name, row in baseline.items():
+            self.assertEqual(row["canon"], historical["all"][name]["canon"])
+            self.assertEqual(row["n"], 1804)
+        self.assertEqual(
+            series["all"]["changes"]["stockDedup"], baseline["TinyASR"]["dedup"]
+        )
+        for label, group in series.items():
+            for key, value in group["stock"].items():
+                self.assertEqual(historical[label]["TinyASR"][key], value)
+            changes = group["changes"]
+            self.assertEqual(group["stock"]["n"], group["RU_IT"]["n"])
+            self.assertEqual(
+                group["stock"]["empty"] - changes["recovered"] + changes["lost"],
+                group["RU_IT"]["empty"],
+            )
+        pilot = report.data("ru-it-rescue")
+        self.assertEqual(pilot["empty"]["n"], series["all"]["RU_IT"]["empty"])
+        self.assertEqual(pilot["control"]["n"], pilot["empty"]["n"])
+        self.assertEqual(
+            report.data("ru-it-noise"), {"n": 12, "ru-it": 0, "patched": 0}
+        )
+        self.assertLessEqual(pilot["empty"]["empty"], series["all"]["RU_IT"]["empty"])
+        speed = report.data("ru-it-speed")
+        self.assertEqual(speed["mixed"]["sec"], report.data("speed")["sec"])
+        for sample in speed.values():
+            for name in ["stock", "RU_IT"]:
+                self.assertEqual(len(sample[name]), 2)
+                for run in sample[name]:
+                    self.assertLessEqual(run["p50"], run["p95"])
+                    self.assertGreater(run["wall"], run["load"])
+
     def test_clustered_slices(self):
         meta = report.data("fleurs-groups")
         self.assertEqual(len(meta), 356)

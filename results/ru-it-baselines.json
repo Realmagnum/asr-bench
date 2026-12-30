@@ -1,0 +1,22 @@
+{
+  "stock_v4": {
+    "n": 1804,
+    "canon": 279,
+    "dedup": 268
+  },
+  "dev": {
+    "n": 1804,
+    "canon": 492,
+    "dedup": 480
+  },
+  "dev10k": {
+    "n": 1804,
+    "canon": 457,
+    "dedup": 444
+  },
+  "TinyASR": {
+    "n": 1804,
+    "canon": 377,
+    "dedup": 360
+  }
+}

@@ -26,6 +26,7 @@
 | handy-computer · [v3 GGUF](https://huggingface.co/handy-computer/gigaam-v3-e2e-rnnt-gguf) · [v4 GGUF](https://huggingface.co/handy-computer/gigaam-v4-e2e-rnnt-gguf) | Сборки Q8_0 для воспроизводимого теста на FLEURS. Сборка v4 также участвовала в декабрьской проверке диктовок и скорости. |
 | alesha-pro · [GigaAM-Dev-GGUF](https://huggingface.co/alesha-pro/GigaAM-Dev-GGUF) | Веса GigaAM-Dev и GigaAM-Dev-10K Q8_0 для сравнения технической лексики и обычной русской речи. |
 | Telegram Messenger · [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | Пакет `en-ru-uk` INT4 и Silero VAD. Язык распознавания — русский. |
+| alesha-pro · [TinyASR-RU-IT](https://huggingface.co/alesha-pro/TinyASR-RU-IT) и [tinyasr-server](https://github.com/alesha-pro/tinyasr-server) | [Отдельная серия](experiments/ru-it.md): замена INT4 в исходной библиотеке, затем проверка модифицированной библиотеки из сервера. |
 | [OpenAI Whisper](https://github.com/openai/whisper) · [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper Medium Q5_0 использовали для контрольного распознавания в одном случае пропуска после паузы. Корпусного сравнения с Whisper здесь нет. |
 
 ## Движки и инструменты

@@ -119,7 +119,7 @@ def score(ref, hyp):
     return [counts(ref[k], hyp[k]) for k in sorted(ref)]
 
 
-def private(hyp, dictionary):
+def compile_terms(dictionary):
     def pattern(s):
         if not s.strip():
             raise ValueError("Empty pattern")
@@ -138,13 +138,17 @@ def private(hyp, dictionary):
             re.IGNORECASE,
         )
 
-    terms = [
+    return [
         (
             pattern(t["canonical"]),
             [pattern(p) for p in t["patterns"] if len(p.strip()) >= 3],
         )
         for t in dictionary
     ]
+
+
+def private(hyp, dictionary):
+    terms = compile_terms(dictionary)
     totals = Counter(items=len(hyp))
     for text in hyp.values():
         words = re.findall(r"[a-zа-яё0-9]+(?:[-'][a-zа-яё0-9]+)*", text, re.IGNORECASE)
