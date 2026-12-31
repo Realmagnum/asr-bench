@@ -84,6 +84,10 @@ class TestBench(unittest.TestCase):
         empty = report.data("ru-it-empty")
         self.assertEqual(empty["verifiedEmpty"], 13)
         self.assertEqual(
+            empty["onVerifiedEmpty"],
+            {"stock": 0, "ru_it": 0, "hint": 0, "dev": 9, "v4": 10},
+        )
+        self.assertEqual(
             (
                 empty["server"]["recovered"],
                 empty["peak"]["recovered"],

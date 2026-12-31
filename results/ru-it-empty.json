@@ -40,5 +40,12 @@
     "recovered": 6,
     "falseText": 6
   },
-  "verifiedEmpty": 13
+  "verifiedEmpty": 13,
+  "onVerifiedEmpty": {
+    "stock": 0,
+    "ru_it": 0,
+    "hint": 0,
+    "dev": 9,
+    "v4": 10
+  }
 }
