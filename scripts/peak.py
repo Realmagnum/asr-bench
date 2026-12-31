@@ -8,7 +8,7 @@ from array import array
 from pathlib import Path
 from statistics import median
 
-from fleurs import tiny
+from fleurs import base, tiny
 
 
 def empty(text):
@@ -35,7 +35,7 @@ def select(rows):
     return silent, [controls[int((i + 0.5) * len(controls) / n)] for i in range(n)]
 
 
-def measure(rows):
+def measure(rows, runtime=None):
     silent, controls = select(rows)
     paths = silent + controls
     peaks = []
@@ -45,8 +45,9 @@ def measure(rows):
         peaks.append(peak)
         return normalized
 
-    before = tiny(paths)
-    after = tiny(paths, transform=adjust)
+    runtime = runtime or base
+    before = tiny(paths, runtime=runtime)
+    after = tiny(paths, transform=adjust, runtime=runtime)
     result = {}
     for label, group, levels in [
         ("empty", silent, peaks[: len(silent)]),
@@ -68,6 +69,12 @@ def measure(rows):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("manifest", type=Path)
+    cli.add_argument(
+        "--runtime", type=Path, help="TinyASR working directory; default .local"
+    )
     args = cli.parse_args()
     with args.manifest.open() as f:
-        print(json.dumps(measure(map(json.loads, f)), indent=2))
+        result = measure(
+            map(json.loads, f), args.runtime.resolve() if args.runtime else None
+        )
+    print(json.dumps(result, indent=2))

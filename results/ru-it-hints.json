@@ -1,0 +1,336 @@
+{
+  "all": {
+    "before": {
+      "n": 1804,
+      "canon": 479,
+      "patterns": 510,
+      "words": 38754,
+      "empty": 13,
+      "latin": 1451,
+      "withCanon": 322,
+      "withPattern": 342,
+      "dedup": 461,
+      "distinct": 105
+    },
+    "after": {
+      "n": 1804,
+      "canon": 882,
+      "patterns": 344,
+      "words": 38718,
+      "empty": 13,
+      "latin": 1729,
+      "withCanon": 501,
+      "withPattern": 255,
+      "dedup": 859,
+      "distinct": 153
+    },
+    "changedRecords": 551,
+    "moreRecords": 282,
+    "lessRecords": 2,
+    "moreTerms": 115,
+    "lessTerms": 1,
+    "gainedTerms": 49,
+    "lostTerms": 1,
+    "target": {
+      "n": 222,
+      "before": 479,
+      "after": 882
+    },
+    "terms": 222,
+    "public": {
+      "before": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 308,
+        "delete": 53,
+        "insert": 20,
+        "ce": 869,
+        "WER": 5.86063682510383,
+        "CER": 2.2125471025562686,
+        "empty": 0,
+        "exact": 171,
+        "punctF1": 84.07707910750507
+      },
+      "after": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 307,
+        "delete": 52,
+        "insert": 19,
+        "ce": 872,
+        "WER": 5.814490078449469,
+        "CER": 2.220185354924127,
+        "empty": 0,
+        "exact": 172,
+        "punctF1": 84.10931174089069
+      },
+      "paired": {
+        "deltaCI": [
+          -0.16274596833851163,
+          0.07614986293024673
+        ],
+        "betterTieWorse": [
+          8,
+          344,
+          4
+        ]
+      },
+      "clusterCI": [
+        -0.15408320493066255,
+        0.06237330422579136
+      ]
+    }
+  },
+  "ru_lost_cons2": {
+    "before": {
+      "n": 1804,
+      "canon": 479,
+      "patterns": 510,
+      "words": 38754,
+      "empty": 13,
+      "latin": 1451,
+      "withCanon": 322,
+      "withPattern": 342,
+      "dedup": 461,
+      "distinct": 105
+    },
+    "after": {
+      "n": 1804,
+      "canon": 712,
+      "patterns": 388,
+      "words": 38697,
+      "empty": 13,
+      "latin": 1605,
+      "withCanon": 422,
+      "withPattern": 282,
+      "dedup": 695,
+      "distinct": 121
+    },
+    "changedRecords": 364,
+    "moreRecords": 174,
+    "lessRecords": 4,
+    "moreTerms": 55,
+    "lessTerms": 8,
+    "gainedTerms": 19,
+    "lostTerms": 3,
+    "target": {
+      "n": 52,
+      "before": 185,
+      "after": 423
+    },
+    "terms": 52,
+    "public": {
+      "before": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 308,
+        "delete": 53,
+        "insert": 20,
+        "ce": 869,
+        "WER": 5.86063682510383,
+        "CER": 2.2125471025562686,
+        "empty": 0,
+        "exact": 171,
+        "punctF1": 84.07707910750507
+      },
+      "after": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 307,
+        "delete": 52,
+        "insert": 19,
+        "ce": 869,
+        "WER": 5.814490078449469,
+        "CER": 2.2125471025562686,
+        "empty": 0,
+        "exact": 171,
+        "punctF1": 84.06676783004552
+      },
+      "paired": {
+        "deltaCI": [
+          -0.13841894801599508,
+          0.04641807210273867
+        ],
+        "betterTieWorse": [
+          6,
+          347,
+          3
+        ]
+      },
+      "clusterCI": [
+        -0.12926159314913557,
+        0.03059507419305492
+      ]
+    }
+  },
+  "ru_lt_dev_or_pat": {
+    "before": {
+      "n": 1804,
+      "canon": 479,
+      "patterns": 510,
+      "words": 38754,
+      "empty": 13,
+      "latin": 1451,
+      "withCanon": 322,
+      "withPattern": 342,
+      "dedup": 461,
+      "distinct": 105
+    },
+    "after": {
+      "n": 1804,
+      "canon": 787,
+      "patterns": 355,
+      "words": 38680,
+      "empty": 13,
+      "latin": 1660,
+      "withCanon": 467,
+      "withPattern": 259,
+      "dedup": 764,
+      "distinct": 137
+    },
+    "changedRecords": 451,
+    "moreRecords": 225,
+    "lessRecords": 6,
+    "moreTerms": 85,
+    "lessTerms": 6,
+    "gainedTerms": 35,
+    "lostTerms": 3,
+    "target": {
+      "n": 116,
+      "before": 310,
+      "after": 619
+    },
+    "terms": 116,
+    "public": {
+      "before": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 308,
+        "delete": 53,
+        "insert": 20,
+        "ce": 869,
+        "WER": 5.86063682510383,
+        "CER": 2.2125471025562686,
+        "empty": 0,
+        "exact": 171,
+        "punctF1": 84.07707910750507
+      },
+      "after": {
+        "items": 356,
+        "words": 6501,
+        "chars": 39276,
+        "replace": 308,
+        "delete": 52,
+        "insert": 19,
+        "ce": 877,
+        "WER": 5.8298723273342565,
+        "CER": 2.2329157755372235,
+        "empty": 0,
+        "exact": 171,
+        "punctF1": 84.0080971659919
+      },
+      "paired": {
+        "deltaCI": [
+          -0.13560343528702729,
+          0.07759155803848541
+        ],
+        "betterTieWorse": [
+          6,
+          347,
+          3
+        ]
+      },
+      "clusterCI": [
+        -0.12558869701726844,
+        0.0657030223390276
+      ]
+    }
+  },
+  "speed": {
+    "mixed": {
+      "n": 60,
+      "sec": 1212.298625,
+      "none": [
+        {
+          "wall": 24.662179332983214,
+          "load": 0.218208,
+          "cpu": 84.215086,
+          "rss": 497156096,
+          "p50": 0.2535075,
+          "p95": 1.146254
+        },
+        {
+          "wall": 19.72129108395893,
+          "load": 0.114625,
+          "cpu": 70.95588500000001,
+          "rss": 500989952,
+          "p50": 0.220345,
+          "p95": 0.80666
+        }
+      ],
+      "hints": [
+        {
+          "wall": 28.945278875005897,
+          "load": 0.591825,
+          "cpu": 88.62236999999999,
+          "rss": 498810880,
+          "p50": 0.27303299999999997,
+          "p95": 1.102532
+        },
+        {
+          "wall": 22.367216625018045,
+          "load": 0.179326,
+          "cpu": 75.82981,
+          "rss": 501383168,
+          "p50": 0.232786,
+          "p95": 0.875637
+        }
+      ]
+    },
+    "short": {
+      "n": 71,
+      "sec": 250.219125,
+      "none": [
+        {
+          "wall": 4.004264124960173,
+          "load": 0.11131,
+          "cpu": 14.104103,
+          "rss": 111788032,
+          "p50": 0.055328,
+          "p95": 0.063126
+        },
+        {
+          "wall": 4.0062571670277975,
+          "load": 0.112513,
+          "cpu": 14.377433,
+          "rss": 113328128,
+          "p50": 0.054463,
+          "p95": 0.068482
+        }
+      ],
+      "hints": [
+        {
+          "wall": 6.130619291972835,
+          "load": 0.111247,
+          "cpu": 16.639806,
+          "rss": 113655808,
+          "p50": 0.084439,
+          "p95": 0.09986
+        },
+        {
+          "wall": 6.196472832991276,
+          "load": 0.111957,
+          "cpu": 16.680163,
+          "rss": 113737728,
+          "p50": 0.084765,
+          "p95": 0.103913
+        }
+      ]
+    }
+  }
+}

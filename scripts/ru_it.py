@@ -164,9 +164,18 @@ if __name__ == "__main__":
     )
     parser.add_argument("--archive", type=Path)
     parser.add_argument("--dictionary", type=Path)
+    parser.add_argument("--runtime", type=Path, default=fleurs.base / "ru-it")
+    parser.add_argument("--phrases", type=Path, help="UTF-8 list, one hotword per line")
+    parser.add_argument(
+        "--score", default="0", help="Hotword bonus; 0 uses runtime default"
+    )
+    parser.add_argument(
+        "--hyp", type=Path, help="Existing hypotheses for compare or rescue"
+    )
+    parser.add_argument("--out", type=Path, help="New local hypothesis JSONL")
     args = parser.parse_args()
     base = fleurs.base
-    out = base / "private-ru-it.jsonl"
+    out = args.out or base / "private-ru-it.jsonl"
     if args.action == "noise":
         result = noise_control()
     elif args.action == "public":
@@ -179,17 +188,22 @@ if __name__ == "__main__":
             parser.error("--archive required")
         rows, ids = archive(args.archive)
         if args.action == "infer":
-            if out.exists():
-                parser.error("Private output exists")
+            if out.exists() or out.suffix != ".jsonl" or out.resolve().parent != base:
+                parser.error("Choose an unused .jsonl filename inside .local")
             paths = [Path(r["file"]).expanduser().resolve(strict=True) for r in rows]
-            fleurs.write(out, fleurs.tiny(paths, runtime=base / "ru-it"))
+            flags = (args.phrases.resolve(), args.score) if args.phrases else ()
+            hyp = fleurs.tiny(paths, runtime=args.runtime, args=flags)
+            fleurs.write(out, hyp)
             result = {"n": len(rows)}
         elif args.action == "rescue":
-            result = rescue(rows, ids, bench.load(out))
+            result = rescue(rows, ids, bench.load(args.hyp or out))
         else:
             if not args.dictionary:
                 parser.error("--dictionary required")
             result = compare(
-                rows, ids, bench.load(out), json.loads(args.dictionary.read_text())
+                rows,
+                ids,
+                bench.load(args.hyp or out),
+                json.loads(args.dictionary.read_text()),
             )
     print(json.dumps(result, indent=None if args.action == "public" else 2))

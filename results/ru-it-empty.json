@@ -1,0 +1,37 @@
+{
+  "n": 13,
+  "controls": 13,
+  "noise": 12,
+  "peak": {
+    "recovered": 2,
+    "changed": 2,
+    "controlChanged": 5,
+    "noiseText": 0
+  },
+  "server": {
+    "recovered": 0,
+    "changed": 1,
+    "controlChanged": 0
+  },
+  "novad": {
+    "recovered": 4,
+    "changed": 5,
+    "controlChanged": 11,
+    "noiseText": 0
+  },
+  "always": {
+    "recovered": 1,
+    "changed": 10,
+    "controlChanged": 1,
+    "noiseText": 0
+  },
+  "full": {
+    "recovered": 5,
+    "changed": 13,
+    "controlChanged": 11,
+    "noiseText": 1
+  },
+  "peakThenNovad": {
+    "recovered": 6
+  }
+}

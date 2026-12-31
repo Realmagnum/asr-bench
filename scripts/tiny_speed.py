@@ -15,7 +15,7 @@ from fleurs import base, pcm
 from ru_it import archive
 
 
-def measure(runtime, src, count):
+def measure(runtime, src, count, args=()):
     src.seek(0)
     with (
         tempfile.TemporaryFile(dir=base) as output,
@@ -23,7 +23,11 @@ def measure(runtime, src, count):
     ):
         start = time.monotonic()
         with subprocess.Popen(
-            ["./tiny"], cwd=runtime, stdin=src, stdout=output, stderr=log
+            ["./tiny", *map(str, args)],
+            cwd=runtime,
+            stdin=src,
+            stdout=output,
+            stderr=log,
         ) as proc:
             _, status, usage = os.wait4(proc.pid, 0)
             wall = time.monotonic() - start

@@ -28,6 +28,8 @@
 | Telegram Messenger · [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | Пакет `en-ru-uk` INT4 и Silero VAD. Язык распознавания — русский. |
 | alesha-pro · [TinyASR-RU-IT](https://huggingface.co/alesha-pro/TinyASR-RU-IT) и [tinyasr-server](https://github.com/alesha-pro/tinyasr-server) | [Отдельная серия](experiments/ru-it.md): замена INT4 в исходной библиотеке, затем проверка модифицированной библиотеки из сервера. |
 | [OpenAI Whisper](https://github.com/openai/whisper) · [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper Medium Q5_0 использовали для контрольного распознавания в одном случае пропуска после паузы. Корпусного сравнения с Whisper здесь нет. |
+| wonderu · [asr-ru-en-benchmark](https://github.com/wonderu/asr-ru-en-benchmark/tree/8a016337eeb88c6ace7bb920225b742597cbba60) | Внешний открытый бенчмарк русской, английской и смешанной речи с шумом. [Обзор методики](experiments/mixed.md); данные и числа принадлежат автору, мы их не воспроизводили. |
+| Telegram Messenger · [train](https://huggingface.co/TelegramMessenger/TinyASR/tree/main/train) | Открытые рецепты подготовки данных, дообучения FP32, QAT и экспорта `.tzf.gz` для будущей гипотезы адаптации под голос. Не запускались. |
 
 ## Движки и инструменты
 

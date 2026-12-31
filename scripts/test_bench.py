@@ -6,6 +6,7 @@ from array import array
 from pathlib import Path
 
 import bench
+import hints
 import peak
 import report
 import ru_it
@@ -80,6 +81,32 @@ class TestBench(unittest.TestCase):
                 for run in sample[name]:
                     self.assertLessEqual(run["p50"], run["p95"])
                     self.assertGreater(run["wall"], run["load"])
+        empty = report.data("ru-it-empty")
+        self.assertEqual(
+            (
+                empty["server"]["recovered"],
+                empty["peak"]["recovered"],
+                empty["peakThenNovad"]["recovered"],
+            ),
+            (0, 2, 6),
+        )
+        self.assertEqual(
+            (empty["full"]["noiseText"], empty["always"]["noiseText"]), (1, 0)
+        )
+        hints = report.data("ru-it-hints")
+        for label in ["all", "ru_lost_cons2", "ru_lt_dev_or_pat"]:
+            row = hints[label]
+            self.assertEqual(row["before"]["canon"], 479)
+            self.assertGreater(row["after"]["canon"], row["before"]["canon"])
+            self.assertEqual(row["after"]["empty"], 13)
+            self.assertEqual(
+                (row["public"]["before"]["items"], row["public"]["after"]["items"]),
+                (356, 356),
+            )
+            self.assertLess(row["public"]["after"]["WER"], 5.86)
+        for sample in hints["speed"].values():
+            for run in sample["none"] + sample["hints"]:
+                self.assertLessEqual(run["p50"], run["p95"])
 
     def test_clustered_slices(self):
         meta = report.data("fleurs-groups")
@@ -148,6 +175,33 @@ class TestBench(unittest.TestCase):
         self.assertEqual((s["empty"], s["exact"], s["punctF1"]), (1, 1, 50))
         self.assertEqual(bench.counts("a", "a b")[3], 1)
         self.assertEqual(bench.counts("a", "b")[1], 1)
+
+    def test_hints(self):
+        dictionary = [
+            {"canonical": "Demo", "patterns": ["демо"]},
+            {"canonical": "Other", "patterns": []},
+        ]
+        before = {"a": "демо", "b": "Demo"}
+        after = {"a": "Demo", "b": "Other"}
+        result = hints.contrast(before, after, dictionary, ["Demo"])
+        self.assertEqual((result["before"]["canon"], result["before"]["dedup"]), (1, 1))
+        self.assertEqual(
+            (result["after"]["canon"], result["after"]["patterns"]), (2, 0)
+        )
+        self.assertEqual(
+            (result["target"]["before"], result["target"]["after"]), (1, 1)
+        )
+        self.assertEqual(
+            (result["changedRecords"], result["moreTerms"], result["lessTerms"]),
+            (2, 1, 0),
+        )
+        self.assertEqual((result["moreRecords"], result["lessRecords"]), (1, 0))
+        duplicate = [{"canonical": "Demo", "patterns": ["демо"]}] * 2
+        source = {"a": "Demo"}
+        stats, _ = hints.describe(source, duplicate)
+        self.assertEqual((stats["canon"], stats["dedup"], stats["distinct"]), (2, 1, 1))
+        with self.assertRaises(ValueError):
+            hints.contrast(before, {"a": "Demo"}, dictionary)
 
     def test_bad_input(self):
         with self.assertRaises(ValueError):

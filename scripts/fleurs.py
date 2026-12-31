@@ -85,9 +85,11 @@ def pcm(path):
     )
 
 
-def tiny(paths, *, transform=None, runtime=base):
+def tiny(paths, *, transform=None, runtime=base, args=()):
     result = {}
-    with sp.Popen(["./tiny"], cwd=runtime, stdin=sp.PIPE, stdout=sp.PIPE) as p:
+    with sp.Popen(
+        ["./tiny", *map(str, args)], cwd=runtime, stdin=sp.PIPE, stdout=sp.PIPE
+    ) as p:
         for path in paths:
             data = pcm(path)
             if not data or path.stem in result:
@@ -154,7 +156,15 @@ if __name__ == "__main__":
         help="TinyASR binary and weights directory",
     )
     cli.add_argument("--out", default="hyp.jsonl")
+    cli.add_argument(
+        "--phrases", type=Path, help="UTF-8 hotword list, one phrase per line"
+    )
+    cli.add_argument(
+        "--score", default="0", help="Hotword bonus; 0 uses runtime default"
+    )
     args = cli.parse_args()
+    if args.phrases and args.action != "tiny":
+        cli.error("--phrases requires tiny")
     if args.action == "prepare":
         prepare()
     else:
@@ -167,7 +177,11 @@ if __name__ == "__main__":
         paths = [base / (k + ".wav") for k in sorted(ref)]
         start = time.monotonic()
         hyp = (
-            tiny(paths, runtime=args.runtime)
+            tiny(
+                paths,
+                runtime=args.runtime,
+                args=(args.phrases.resolve(), args.score) if args.phrases else (),
+            )
             if args.action == "tiny"
             else giga(paths, args.cli, args.model)
         )
