@@ -82,6 +82,7 @@ class TestBench(unittest.TestCase):
                     self.assertLessEqual(run["p50"], run["p95"])
                     self.assertGreater(run["wall"], run["load"])
         empty = report.data("ru-it-empty")
+        self.assertEqual(empty["verifiedEmpty"], 13)
         self.assertEqual(
             (
                 empty["server"]["recovered"],
@@ -93,6 +94,8 @@ class TestBench(unittest.TestCase):
         self.assertEqual(
             (empty["full"]["noiseText"], empty["always"]["noiseText"]), (1, 0)
         )
+        for name in ("peak", "novad", "peakThenNovad"):
+            self.assertEqual(empty[name]["falseText"], empty[name]["recovered"])
         hints = report.data("ru-it-hints")
         for label in ["all", "ru_lost_cons2", "ru_lt_dev_or_pat"]:
             row = hints[label]
