@@ -1,0 +1,393 @@
+{
+  "baseline": {
+    "all": {
+      "stock": {
+        "n": 1804,
+        "words": 37510,
+        "empty": 33,
+        "latin": 1048,
+        "canon": 377,
+        "withCanon": 251,
+        "patterns": 494,
+        "withPattern": 345,
+        "distinct": 90
+      },
+      "RU_IT": {
+        "n": 1804,
+        "words": 38725,
+        "empty": 13,
+        "latin": 1569,
+        "canon": 546,
+        "withCanon": 363,
+        "patterns": 460,
+        "withPattern": 318,
+        "distinct": 107
+      },
+      "changes": {
+        "stockDedup": 360,
+        "ruItDedup": 527,
+        "recovered": 20,
+        "lost": 0,
+        "moreCanon": 175,
+        "lessCanon": 33,
+        "sameWords": 685
+      }
+    },
+    "short": {
+      "stock": {
+        "n": 1359,
+        "words": 16606,
+        "empty": 27,
+        "latin": 479,
+        "canon": 177,
+        "withCanon": 131,
+        "patterns": 213,
+        "withPattern": 180,
+        "distinct": 58
+      },
+      "RU_IT": {
+        "n": 1359,
+        "words": 17000,
+        "empty": 8,
+        "latin": 739,
+        "canon": 251,
+        "withCanon": 189,
+        "patterns": 201,
+        "withPattern": 167,
+        "distinct": 72
+      },
+      "changes": {
+        "stockDedup": 167,
+        "ruItDedup": 240,
+        "recovered": 19,
+        "lost": 0,
+        "moreCanon": 84,
+        "lessCanon": 16,
+        "sameWords": 629
+      }
+    },
+    "long": {
+      "stock": {
+        "n": 361,
+        "words": 18760,
+        "empty": 4,
+        "latin": 483,
+        "canon": 174,
+        "withCanon": 100,
+        "patterns": 244,
+        "withPattern": 138,
+        "distinct": 64
+      },
+      "RU_IT": {
+        "n": 361,
+        "words": 19479,
+        "empty": 4,
+        "latin": 706,
+        "canon": 252,
+        "withCanon": 142,
+        "patterns": 231,
+        "withPattern": 131,
+        "distinct": 82
+      },
+      "changes": {
+        "stockDedup": 167,
+        "ruItDedup": 244,
+        "recovered": 0,
+        "lost": 0,
+        "moreCanon": 74,
+        "lessCanon": 14,
+        "sameWords": 42
+      }
+    }
+  },
+  "baselineVsV1": {
+    "before": {
+      "n": 1804,
+      "canon": 479,
+      "patterns": 510,
+      "words": 38754,
+      "empty": 13,
+      "latin": 1451,
+      "withCanon": 322,
+      "withPattern": 342,
+      "dedup": 461,
+      "distinct": 105
+    },
+    "after": {
+      "n": 1804,
+      "canon": 546,
+      "patterns": 460,
+      "words": 38725,
+      "empty": 13,
+      "latin": 1569,
+      "withCanon": 363,
+      "withPattern": 318,
+      "dedup": 527,
+      "distinct": 107
+    },
+    "changedRecords": 748,
+    "moreRecords": 76,
+    "lessRecords": 17,
+    "moreTerms": 31,
+    "lessTerms": 10,
+    "gainedTerms": 3,
+    "lostTerms": 1
+  },
+  "hints": {
+    "before": {
+      "n": 1804,
+      "canon": 546,
+      "patterns": 460,
+      "words": 38725,
+      "empty": 13,
+      "latin": 1569,
+      "withCanon": 363,
+      "withPattern": 318,
+      "dedup": 527,
+      "distinct": 107
+    },
+    "after": {
+      "n": 1804,
+      "canon": 929,
+      "patterns": 321,
+      "words": 38717,
+      "empty": 13,
+      "latin": 1865,
+      "withCanon": 527,
+      "withPattern": 240,
+      "dedup": 905,
+      "distinct": 157
+    },
+    "changedRecords": 625,
+    "moreRecords": 286,
+    "lessRecords": 2,
+    "moreTerms": 118,
+    "lessTerms": 3,
+    "gainedTerms": 51,
+    "lostTerms": 1,
+    "target": {
+      "n": 222,
+      "before": 546,
+      "after": 929
+    }
+  },
+  "hintsVsV1Hints": {
+    "before": {
+      "n": 1804,
+      "canon": 882,
+      "patterns": 344,
+      "words": 38718,
+      "empty": 13,
+      "latin": 1729,
+      "withCanon": 501,
+      "withPattern": 255,
+      "dedup": 859,
+      "distinct": 153
+    },
+    "after": {
+      "n": 1804,
+      "canon": 929,
+      "patterns": 321,
+      "words": 38717,
+      "empty": 13,
+      "latin": 1865,
+      "withCanon": 527,
+      "withPattern": 240,
+      "dedup": 905,
+      "distinct": 157
+    },
+    "changedRecords": 787,
+    "moreRecords": 64,
+    "lessRecords": 22,
+    "moreTerms": 39,
+    "lessTerms": 14,
+    "gainedTerms": 6,
+    "lostTerms": 2
+  },
+  "fleurs": {
+    "summary": {
+      "items": 356,
+      "words": 6501,
+      "chars": 39276,
+      "replace": 308,
+      "delete": 54,
+      "insert": 22,
+      "ce": 905,
+      "WER": 5.906783571758191,
+      "CER": 2.3042061309705675,
+      "empty": 0,
+      "exact": 176,
+      "punctF1": 84.6076458752515
+    },
+    "digits": {
+      "without": {
+        "n": 316,
+        "texts": 131,
+        "words": 5534,
+        "errors": 278,
+        "wer": 5.023491145645103
+      },
+      "with": {
+        "n": 40,
+        "texts": 19,
+        "words": 967,
+        "errors": 106,
+        "wer": 10.961737331954499
+      }
+    },
+    "intervals": {
+      "RU_IT_vs_stock_v3": [
+        0.2568363801178426,
+        1.910551454624403
+      ],
+      "RU_IT_vs_stock_v4": [
+        1.3173834039975771,
+        3.011215240436319
+      ],
+      "RU_IT_vs_dev": [
+        1.5001595914458985,
+        3.175340768277571
+      ],
+      "RU_IT_vs_dev10k": [
+        1.1972274732199117,
+        2.9529770502327075
+      ],
+      "RU_IT_vs_TinyASR": [
+        -0.592568866111467,
+        0.4125916870415648
+      ]
+    },
+    "betterTieWorse": {
+      "stock_v3": [
+        55,
+        211,
+        90
+      ],
+      "stock_v4": [
+        39,
+        204,
+        113
+      ],
+      "dev": [
+        35,
+        208,
+        113
+      ],
+      "dev10k": [
+        51,
+        191,
+        114
+      ],
+      "TinyASR": [
+        41,
+        276,
+        39
+      ]
+    },
+    "vsV1": {
+      "paired": {
+        "deltaCI": [
+          -0.16991041087426628,
+          0.27243832299076737
+        ],
+        "betterTieWorse": [
+          18,
+          316,
+          22
+        ]
+      },
+      "clusterCI": [
+        -0.21766169154228857,
+        0.3043037240979568
+      ]
+    }
+  },
+  "fleursServer": {
+    "noPrompt": {
+      "items": 356,
+      "words": 6501,
+      "chars": 39276,
+      "replace": 308,
+      "delete": 52,
+      "insert": 21,
+      "ce": 882,
+      "WER": 5.86063682510383,
+      "CER": 2.2456461961503207,
+      "empty": 0,
+      "exact": 175,
+      "punctF1": 84.30583501006036
+    },
+    "hints": {
+      "items": 356,
+      "words": 6501,
+      "chars": 39276,
+      "replace": 305,
+      "delete": 52,
+      "insert": 22,
+      "ce": 897,
+      "WER": 5.8298723273342565,
+      "CER": 2.283837457989612,
+      "empty": 0,
+      "exact": 173,
+      "punctF1": 84.29003021148036
+    },
+    "noPromptVsUpstream": {
+      "deltaCI": [
+        -0.15055706112616682,
+        0.046853037638606904
+      ],
+      "betterTieWorse": [
+        5,
+        348,
+        3
+      ]
+    },
+    "hintsVsNoPrompt": {
+      "deltaCI": [
+        -0.1817906377821542,
+        0.12283126055581145
+      ],
+      "betterTieWorse": [
+        8,
+        341,
+        7
+      ]
+    }
+  },
+  "terms": {
+    "n": 54,
+    "v1BaseExact": 6,
+    "v1BaseWER": 78.95,
+    "v2BaseExact": 9,
+    "v2BaseWER": 73.68,
+    "v1HintsExact": 28,
+    "v1HintsWER": 44.74,
+    "v2HintsExact": 28,
+    "v2HintsWER": 42.11
+  },
+  "review": {
+    "n": 26,
+    "v1WER": 13.47,
+    "v2WER": 13.74,
+    "devWER": 11.02,
+    "v1Exact": 3,
+    "v2Exact": 2,
+    "devExact": 5,
+    "hintAdded": 56,
+    "hintKept": 29
+  },
+  "empties": {
+    "verified": 13,
+    "v2Empty": 13,
+    "v2NonemptyOnVerified": 0,
+    "v2NoiseText": 0
+  },
+  "serverHotwords": {
+    "audioSeconds": 5.34,
+    "hotwords0": 0.089,
+    "hotwords222": 0.102,
+    "hotwords2000": 0.301,
+    "hotwords2000Repeat": 0.306,
+    "hotwords10000": 1.252
+  }
+}

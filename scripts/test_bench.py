@@ -183,6 +183,33 @@ class TestBench(unittest.TestCase):
         self.assertEqual(bench.counts("a", "a b")[3], 1)
         self.assertEqual(bench.counts("a", "b")[1], 1)
 
+    def test_ru_it_v2(self):
+        data = report.data("ru-it-v2")
+        all_rows = data["baseline"]["all"]
+        self.assertEqual(
+            (
+                all_rows["stock"]["canon"],
+                all_rows["RU_IT"]["canon"],
+                all_rows["changes"]["stockDedup"],
+                all_rows["changes"]["ruItDedup"],
+            ),
+            (377, 546, 360, 527),
+        )
+        self.assertEqual(
+            (data["hints"]["before"]["canon"], data["hints"]["after"]["canon"]),
+            (546, 929),
+        )
+        self.assertEqual(data["empties"]["v2NonemptyOnVerified"], 0)
+        self.assertEqual(data["fleurs"]["summary"]["items"], 356)
+        self.assertEqual(data["review"]["n"], 26)
+        self.assertEqual(len(report.data("ru-it-v2-public")["rows"]), 356)
+        speed = report.data("ru-it-v2-speed")
+        for sample in speed.values():
+            for name in ("stock", "v1", "v2", "server"):
+                self.assertEqual(len(sample[name]), 2)
+                for run in sample[name]:
+                    self.assertGreater(run["wall"], run["load"])
+
     def test_hints(self):
         dictionary = [
             {"canonical": "Demo", "patterns": ["демо"]},

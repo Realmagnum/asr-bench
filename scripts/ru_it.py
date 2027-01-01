@@ -180,7 +180,7 @@ if __name__ == "__main__":
         result = noise_control()
     elif args.action == "public":
         rows = bench.score(
-            bench.load(fleurs.manifest), bench.load(base / "ru-it.jsonl")
+            bench.load(fleurs.manifest), bench.load(args.hyp or base / "ru-it.jsonl")
         )
         result = dict(rows=rows, **public(rows))
     else:

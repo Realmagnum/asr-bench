@@ -1,0 +1,101 @@
+{
+  "all": {
+    "stock": {
+      "n": 1804,
+      "words": 37510,
+      "empty": 33,
+      "latin": 1048,
+      "canon": 377,
+      "withCanon": 251,
+      "patterns": 494,
+      "withPattern": 345,
+      "distinct": 90
+    },
+    "RU_IT": {
+      "n": 1804,
+      "words": 38725,
+      "empty": 13,
+      "latin": 1569,
+      "canon": 546,
+      "withCanon": 363,
+      "patterns": 460,
+      "withPattern": 318,
+      "distinct": 107
+    },
+    "changes": {
+      "stockDedup": 360,
+      "ruItDedup": 527,
+      "recovered": 20,
+      "lost": 0,
+      "moreCanon": 175,
+      "lessCanon": 33,
+      "sameWords": 685
+    }
+  },
+  "short": {
+    "stock": {
+      "n": 1359,
+      "words": 16606,
+      "empty": 27,
+      "latin": 479,
+      "canon": 177,
+      "withCanon": 131,
+      "patterns": 213,
+      "withPattern": 180,
+      "distinct": 58
+    },
+    "RU_IT": {
+      "n": 1359,
+      "words": 17000,
+      "empty": 8,
+      "latin": 739,
+      "canon": 251,
+      "withCanon": 189,
+      "patterns": 201,
+      "withPattern": 167,
+      "distinct": 72
+    },
+    "changes": {
+      "stockDedup": 167,
+      "ruItDedup": 240,
+      "recovered": 19,
+      "lost": 0,
+      "moreCanon": 84,
+      "lessCanon": 16,
+      "sameWords": 629
+    }
+  },
+  "long": {
+    "stock": {
+      "n": 361,
+      "words": 18760,
+      "empty": 4,
+      "latin": 483,
+      "canon": 174,
+      "withCanon": 100,
+      "patterns": 244,
+      "withPattern": 138,
+      "distinct": 64
+    },
+    "RU_IT": {
+      "n": 361,
+      "words": 19479,
+      "empty": 4,
+      "latin": 706,
+      "canon": 252,
+      "withCanon": 142,
+      "patterns": 231,
+      "withPattern": 131,
+      "distinct": 82
+    },
+    "changes": {
+      "stockDedup": 167,
+      "ruItDedup": 244,
+      "recovered": 0,
+      "lost": 0,
+      "moreCanon": 74,
+      "lessCanon": 14,
+      "sameWords": 42
+    }
+  }
+}

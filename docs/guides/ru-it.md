@@ -1,6 +1,6 @@
 # Как повторить сравнение TinyASR и RU-IT
 
-[Отчёт](../experiments/ru-it.md) · [Протокол](protocol.md) · [Базовая установка](reproduce.md)
+[Отчёт](../experiments/ru-it.md) · [Проверка v2 и сервера v1.2](ru-it-v2.md) · [Протокол](protocol.md) · [Базовая установка](reproduce.md)
 
 ## Публичный тест
 
