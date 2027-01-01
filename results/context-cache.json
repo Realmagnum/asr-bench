@@ -4,42 +4,42 @@
   "cases": {
     "none": {
       "terms": 0,
-      "baselineFirst": 0.0667,
-      "baselineWarmMedian": 0.0671,
-      "cachedCold": 0.0668,
-      "cachedWarmMedian": 0.0693,
+      "baselineFirst": 0.0673,
+      "baselineWarmMedian": 0.0673,
+      "cachedCold": 0.0667,
+      "cachedWarmMedian": 0.083,
       "identical": 1
     },
     "synthetic222": {
       "terms": 222,
-      "baselineFirst": 0.1344,
-      "baselineWarmMedian": 0.1597,
-      "cachedCold": 0.1571,
-      "cachedWarmMedian": 0.0973,
+      "baselineFirst": 0.1445,
+      "baselineWarmMedian": 0.1344,
+      "cachedCold": 0.1452,
+      "cachedWarmMedian": 0.0675,
       "identical": 1
     },
     "synthetic2000": {
       "terms": 2000,
-      "baselineFirst": 0.7175,
-      "baselineWarmMedian": 0.6716,
-      "cachedCold": 0.6694,
-      "cachedWarmMedian": 0.0683,
+      "baselineFirst": 0.6579,
+      "baselineWarmMedian": 0.6562,
+      "cachedCold": 0.7505,
+      "cachedWarmMedian": 0.0719,
       "identical": 1
     },
     "synthetic10000": {
       "terms": 10000,
-      "baselineFirst": 3.1698,
-      "baselineWarmMedian": 3.0769,
-      "cachedCold": 3.021,
-      "cachedWarmMedian": 0.0968,
+      "baselineFirst": 2.9659,
+      "baselineWarmMedian": 2.9777,
+      "cachedCold": 3.5921,
+      "cachedWarmMedian": 0.0695,
       "identical": 1
     },
     "local": {
       "terms": 222,
-      "baselineFirst": 0.1002,
-      "baselineWarmMedian": 0.1002,
-      "cachedCold": 0.0994,
-      "cachedWarmMedian": 0.0698,
+      "baselineFirst": 0.0982,
+      "baselineWarmMedian": 0.0985,
+      "cachedCold": 0.1038,
+      "cachedWarmMedian": 0.0783,
       "identical": 1
     }
   },

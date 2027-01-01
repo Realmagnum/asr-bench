@@ -5,7 +5,7 @@
 ## Что нужно
 
 1. Два HTTP-сервера на одном и том же `.tzf.gz`, с одинаковыми `--lang`, `--beam`, `--hotword-score`, `--max-hotwords`, `--itn`, `--threads` и VAD:
-   - исходный `tinyasr-server` v1.2 (commit `e6d20a9211f5d2f5fc8ae3e844d19c11f3d1cce3`);
+   - исходный `tinyasr-server` (commit `2e45ef69587fa4644ea64aba48ce5c7b118be7d7`);
    - сборка с `ContextCache`. Локальный патч и бинарник лежат в `tinyasr-eval/` вне публичного репозитория: `tinyasr-server-v1.2-context-cache.patch` и `tinyasr-server-v1.2-context-cache`.
 2. Подготовленные WAV FLEURS dev в `.local/0000.wav`…`.local/0355.wav` (см. [подготовку](reproduce.md)).
 3. Только стандартная библиотека Python 3; скрипт [scripts/cache_eval.py](../../scripts/cache_eval.py).
