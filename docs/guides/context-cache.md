@@ -36,10 +36,10 @@ cp target/release/tinyasr-server ../tinyasr-server-cache
   --threads 4 --lang ru --beam 4 --max-hotwords 10000 --itn off --port 8771 --log .local/cache-opt.log &
 uv run --python 3.12 python scripts/cache_eval.py \
   --baseline http://127.0.0.1:8770 --cached http://127.0.0.1:8771 \
-  --wav .local/0070.wav --repeats 3 --fleurs-dir .local \
+  --wav .local/0070.wav --repeats 10 --fleurs-dir .local \
   --prompt-file .local/hints-all.txt --prompt-label local > results/context-cache.json
 ```
 
-`cache_eval.py` сам создаёт синтетические списки на 222, 2 000 и 10 000 терминов, делает три повтора, сравнивает тексты baseline и кэшированной сборки и проверяет все 356 файлов FLEURS с выбранным prompt-файлом. Результат содержит только числовые поля: время, число терминов и `different=0`; сами тексты и приватный словарь в JSON не пишутся. Для проверки без словаря пропустите `--prompt-file`; для проверки без FLEURS — `--fleurs-dir`.
+`cache_eval.py` сам создаёт синтетические списки на 222, 2 000 и 10 000 терминов, делает 10 повторов, сравнивает тексты baseline и кэшированной сборки, проверяет все 356 файлов FLEURS с выбранным prompt-файлом и чередует prompt A(222)/пусто/B(2000)/A в файловом и потоковом API (6 и 4 проверки). Результат содержит только числовые поля: время, число терминов, `different=0` и счётчики изоляции; сами тексты и приватный словарь в JSON не пишутся. Для проверки без словаря пропустите `--prompt-file`; для проверки без FLEURS — `--fleurs-dir`.
 
 Остановите серверы после теста: `pkill -f 'tinyasr-server.*8770'` и аналогично для 8771.

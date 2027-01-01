@@ -13,7 +13,7 @@ import time
 import uuid
 import wave
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlencode, urlparse
 
 
 def multipart(path, prompt, boundary):
@@ -59,6 +59,42 @@ class Client:
             raise RuntimeError(f"HTTP {response.status}: {raw[:200]!r}")
         return elapsed, json.loads(raw)["text"]
 
+    def stream(self, path, prompt):
+        with wave.open(str(path), "rb") as source:
+            if (
+                source.getframerate(),
+                source.getnchannels(),
+                source.getsampwidth(),
+            ) != (16000, 1, 2):
+                raise ValueError("stream eval expects 16 kHz mono PCM16 WAV")
+            pcm = source.readframes(source.getnframes())
+        query = urlencode(
+            {
+                "lang": "ru",
+                "format": "pcm_s16le",
+                "sample_rate": 16000,
+                "chunk_ms": 320,
+                "prompt": prompt,
+            }
+        )
+        conn = http.client.HTTPConnection(self.host, self.port, timeout=120)
+        conn.request(
+            "POST",
+            self.base + "/v1/audio/stream?" + query,
+            pcm,
+            {
+                "Content-Type": "application/octet-stream",
+                "Content-Length": str(len(pcm)),
+            },
+        )
+        response = conn.getresponse()
+        raw = response.read()
+        conn.close()
+        if response.status != 200:
+            raise RuntimeError(f"stream HTTP {response.status}: {raw[:200]!r}")
+        lines = [json.loads(line) for line in raw.decode().splitlines() if line.strip()]
+        return next(line["text"] for line in lines if line.get("type") == "done")
+
 
 def synthetic_prompt(terms):
     if terms == 0:
@@ -71,7 +107,7 @@ def main():
     cli.add_argument("--baseline", required=True, help="URL of the uncached server")
     cli.add_argument("--cached", required=True, help="URL of the cached server")
     cli.add_argument("--wav", type=Path, required=True)
-    cli.add_argument("--repeats", type=int, default=3)
+    cli.add_argument("--repeats", type=int, default=10)
     cli.add_argument(
         "--prompt-file", type=Path, help="Optional local hotword list, one per line"
     )
@@ -147,6 +183,30 @@ def main():
             ):
                 different += 1
         result["fleursCompare"] = {"files": len(files), "different": different}
+    # Alternate different dictionaries and an empty prompt in both APIs. A cached response must match an
+    # uncached response for the same prompt, regardless of which prompt was used immediately before it.
+    prompt_a = synthetic_prompt(222)
+    prompt_b = synthetic_prompt(2000)
+    file_sequence = [prompt_a, "", prompt_b, prompt_a, "", prompt_b]
+    base_file = {p: baseline.transcribe(args.wav, p)[1] for p in set(file_sequence)}
+    file_different = 0
+    for prompt in file_sequence:
+        file_different += int(
+            cached.transcribe(args.wav, prompt)[1] != base_file[prompt]
+        )
+    stream_sequence = [prompt_a, "", prompt_b, prompt_a]
+    stream_baseline = {p: baseline.stream(args.wav, p) for p in set(stream_sequence)}
+    stream_different = 0
+    for prompt in stream_sequence:
+        stream_different += int(
+            cached.stream(args.wav, prompt) != stream_baseline[prompt]
+        )
+    result["isolation"] = {
+        "fileChecks": len(file_sequence),
+        "fileDifferent": file_different,
+        "streamChecks": len(stream_sequence),
+        "streamDifferent": stream_different,
+    }
     print(json.dumps(result, indent=2))
 
 

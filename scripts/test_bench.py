@@ -213,6 +213,16 @@ class TestBench(unittest.TestCase):
     def test_context_cache_results(self):
         cache = report.data("context-cache")
         self.assertEqual(cache["fleursCompare"], {"files": 356, "different": 0})
+        self.assertEqual(
+            cache["isolation"],
+            {
+                "fileChecks": 6,
+                "fileDifferent": 0,
+                "streamChecks": 4,
+                "streamDifferent": 0,
+            },
+        )
+        self.assertEqual(cache["repeats"], 10)
         for name in (
             "none",
             "synthetic222",
