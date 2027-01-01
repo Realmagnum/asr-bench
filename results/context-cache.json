@@ -1,0 +1,50 @@
+{
+  "audioSeconds": 5.34,
+  "repeats": 3,
+  "cases": {
+    "none": {
+      "terms": 0,
+      "baselineFirst": 0.0667,
+      "baselineWarmMedian": 0.0671,
+      "cachedCold": 0.0668,
+      "cachedWarmMedian": 0.0693,
+      "identical": 1
+    },
+    "synthetic222": {
+      "terms": 222,
+      "baselineFirst": 0.1344,
+      "baselineWarmMedian": 0.1597,
+      "cachedCold": 0.1571,
+      "cachedWarmMedian": 0.0973,
+      "identical": 1
+    },
+    "synthetic2000": {
+      "terms": 2000,
+      "baselineFirst": 0.7175,
+      "baselineWarmMedian": 0.6716,
+      "cachedCold": 0.6694,
+      "cachedWarmMedian": 0.0683,
+      "identical": 1
+    },
+    "synthetic10000": {
+      "terms": 10000,
+      "baselineFirst": 3.1698,
+      "baselineWarmMedian": 3.0769,
+      "cachedCold": 3.021,
+      "cachedWarmMedian": 0.0968,
+      "identical": 1
+    },
+    "local": {
+      "terms": 222,
+      "baselineFirst": 0.1002,
+      "baselineWarmMedian": 0.1002,
+      "cachedCold": 0.0994,
+      "cachedWarmMedian": 0.0698,
+      "identical": 1
+    }
+  },
+  "fleursCompare": {
+    "files": 356,
+    "different": 0
+  }
+}

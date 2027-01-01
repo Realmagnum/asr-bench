@@ -210,6 +210,26 @@ class TestBench(unittest.TestCase):
                 for run in sample[name]:
                     self.assertGreater(run["wall"], run["load"])
 
+    def test_context_cache_results(self):
+        cache = report.data("context-cache")
+        self.assertEqual(cache["fleursCompare"], {"files": 356, "different": 0})
+        for name in (
+            "none",
+            "synthetic222",
+            "synthetic2000",
+            "synthetic10000",
+            "local",
+        ):
+            case = cache["cases"][name]
+            self.assertEqual(case["identical"], 1)
+            self.assertGreater(case["baselineFirst"], 0)
+            if name != "none":
+                self.assertLessEqual(case["cachedWarmMedian"], case["baselineFirst"])
+        self.assertGreater(
+            cache["cases"]["synthetic10000"]["baselineWarmMedian"],
+            cache["cases"]["synthetic10000"]["cachedWarmMedian"],
+        )
+
     def test_hints(self):
         dictionary = [
             {"canonical": "Demo", "patterns": ["демо"]},
