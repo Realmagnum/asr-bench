@@ -374,7 +374,9 @@
     "v2Exact": 2,
     "devExact": 5,
     "hintAdded": 56,
-    "hintKept": 29
+    "hintKept": 29,
+    "v2HintAdded": 47,
+    "v2HintKept": 26
   },
   "empties": {
     "verified": 13,
