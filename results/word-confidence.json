@@ -1,0 +1,3808 @@
+{
+  "v2": {
+    "fleurs": {
+      "plain": {
+        "clips": 356,
+        "refWords": 6501,
+        "replace": 307,
+        "delete": 47,
+        "insert": 17,
+        "wer": 5.71,
+        "hypWords": 6425,
+        "wrong": 317,
+        "wrongRate": 4.93,
+        "auroc": {
+          "mean": 0.6629,
+          "min": 0.6675,
+          "last": 0.653,
+          "alpha": 0.6608
+        },
+        "median": {
+          "mean": {
+            "correct": -0.07,
+            "wrong": -0.31
+          },
+          "min": {
+            "correct": -0.16,
+            "wrong": -0.789
+          },
+          "last": {
+            "correct": -0.007,
+            "wrong": -0.089
+          },
+          "alpha": {
+            "correct": -0.042,
+            "wrong": -0.276
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.01,
+              "precision": 2.17,
+              "recall": 2.21,
+              "lift": 0.44
+            },
+            "min": {
+              "flagged": 5.01,
+              "precision": 3.73,
+              "recall": 3.79,
+              "lift": 0.76
+            },
+            "last": {
+              "flagged": 5.01,
+              "precision": 7.14,
+              "recall": 7.26,
+              "lift": 1.45
+            },
+            "alpha": {
+              "flagged": 5.01,
+              "precision": 1.86,
+              "recall": 1.89,
+              "lift": 0.38
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.01,
+              "precision": 2.95,
+              "recall": 5.99,
+              "lift": 0.6
+            },
+            "min": {
+              "flagged": 10.01,
+              "precision": 4.67,
+              "recall": 9.46,
+              "lift": 0.95
+            },
+            "last": {
+              "flagged": 10.01,
+              "precision": 7.0,
+              "recall": 14.2,
+              "lift": 1.42
+            },
+            "alpha": {
+              "flagged": 10.01,
+              "precision": 2.64,
+              "recall": 5.36,
+              "lift": 0.54
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 5.6,
+              "recall": 22.71,
+              "lift": 1.14
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 5.53,
+              "recall": 22.4,
+              "lift": 1.12
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 7.7,
+              "recall": 31.23,
+              "lift": 1.56
+            },
+            "alpha": {
+              "flagged": 20.0,
+              "precision": 4.98,
+              "recall": 20.19,
+              "lift": 1.01
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 27.22,
+              "precision": 6.06,
+              "recall": 33.44,
+              "lift": 1.23
+            },
+            "min": {
+              "flagged": 39.55,
+              "precision": 7.83,
+              "recall": 62.78,
+              "lift": 1.59
+            },
+            "last": {
+              "flagged": 14.8,
+              "precision": 7.15,
+              "recall": 21.45,
+              "lift": 1.45
+            },
+            "alpha": {
+              "flagged": 25.67,
+              "precision": 5.64,
+              "recall": 29.34,
+              "lift": 1.14
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 17.73,
+              "precision": 5.18,
+              "recall": 18.61,
+              "lift": 1.05
+            },
+            "min": {
+              "flagged": 30.3,
+              "precision": 6.88,
+              "recall": 42.27,
+              "lift": 1.4
+            },
+            "last": {
+              "flagged": 8.36,
+              "precision": 6.7,
+              "recall": 11.36,
+              "lift": 1.36
+            },
+            "alpha": {
+              "flagged": 17.04,
+              "precision": 4.47,
+              "recall": 15.46,
+              "lift": 0.91
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 7.41,
+              "precision": 2.1,
+              "recall": 3.15,
+              "lift": 0.43
+            },
+            "min": {
+              "flagged": 22.47,
+              "precision": 5.75,
+              "recall": 26.18,
+              "lift": 1.17
+            },
+            "last": {
+              "flagged": 4.58,
+              "precision": 6.46,
+              "recall": 5.99,
+              "lift": 1.31
+            },
+            "alpha": {
+              "flagged": 7.52,
+              "precision": 1.86,
+              "recall": 2.84,
+              "lift": 0.38
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 3.04,
+              "precision": 1.03,
+              "recall": 0.63,
+              "lift": 0.21
+            },
+            "min": {
+              "flagged": 16.5,
+              "precision": 5.57,
+              "recall": 18.61,
+              "lift": 1.13
+            },
+            "last": {
+              "flagged": 2.68,
+              "precision": 7.56,
+              "recall": 4.1,
+              "lift": 1.53
+            },
+            "alpha": {
+              "flagged": 3.19,
+              "precision": 0.49,
+              "recall": 0.32,
+              "lift": 0.1
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 12.42,
+            "precision": 4.76,
+            "recall": 11.99,
+            "lift": 0.97
+          },
+          "r20": {
+            "flagged": 22.35,
+            "precision": 6.89,
+            "recall": 31.23,
+            "lift": 1.4
+          }
+        },
+        "ci95": {
+          "low": 0.6385,
+          "high": 0.6806
+        },
+        "termWords": {
+          "n": 0
+        },
+        "clip": {
+          "n": 356,
+          "withWrong": 177,
+          "aurocMinAlpha": 0.5462
+        }
+      },
+      "hints": {
+        "clips": 356,
+        "refWords": 6501,
+        "replace": 308,
+        "delete": 47,
+        "insert": 19,
+        "wer": 5.75,
+        "hypWords": 6427,
+        "wrong": 320,
+        "wrongRate": 4.98,
+        "auroc": {
+          "mean": 0.6638,
+          "min": 0.6649,
+          "last": 0.6566,
+          "alpha": 0.664
+        },
+        "median": {
+          "mean": {
+            "correct": -0.068,
+            "wrong": -0.309
+          },
+          "min": {
+            "correct": -0.158,
+            "wrong": -0.739
+          },
+          "last": {
+            "correct": -0.006,
+            "wrong": -0.081
+          },
+          "alpha": {
+            "correct": -0.041,
+            "wrong": -0.265
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.01,
+              "precision": 2.48,
+              "recall": 2.5,
+              "lift": 0.5
+            },
+            "min": {
+              "flagged": 5.01,
+              "precision": 4.35,
+              "recall": 4.38,
+              "lift": 0.87
+            },
+            "last": {
+              "flagged": 5.01,
+              "precision": 6.52,
+              "recall": 6.56,
+              "lift": 1.31
+            },
+            "alpha": {
+              "flagged": 5.01,
+              "precision": 2.48,
+              "recall": 2.5,
+              "lift": 0.5
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 4.04,
+              "recall": 8.12,
+              "lift": 0.81
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 4.98,
+              "recall": 10.0,
+              "lift": 1.0
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 7.78,
+              "recall": 15.62,
+              "lift": 1.56
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 3.42,
+              "recall": 6.88,
+              "lift": 0.69
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.01,
+              "precision": 5.68,
+              "recall": 22.81,
+              "lift": 1.14
+            },
+            "min": {
+              "flagged": 20.01,
+              "precision": 5.29,
+              "recall": 21.25,
+              "lift": 1.06
+            },
+            "last": {
+              "flagged": 20.01,
+              "precision": 8.16,
+              "recall": 32.81,
+              "lift": 1.64
+            },
+            "alpha": {
+              "flagged": 20.01,
+              "precision": 5.13,
+              "recall": 20.62,
+              "lift": 1.03
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 27.17,
+              "precision": 6.36,
+              "recall": 34.69,
+              "lift": 1.28
+            },
+            "min": {
+              "flagged": 39.51,
+              "precision": 7.8,
+              "recall": 61.88,
+              "lift": 1.57
+            },
+            "last": {
+              "flagged": 14.77,
+              "precision": 7.48,
+              "recall": 22.19,
+              "lift": 1.5
+            },
+            "alpha": {
+              "flagged": 25.55,
+              "precision": 6.21,
+              "recall": 31.88,
+              "lift": 1.25
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 17.83,
+              "precision": 5.32,
+              "recall": 19.06,
+              "lift": 1.07
+            },
+            "min": {
+              "flagged": 30.33,
+              "precision": 6.62,
+              "recall": 40.31,
+              "lift": 1.33
+            },
+            "last": {
+              "flagged": 8.5,
+              "precision": 6.96,
+              "recall": 11.88,
+              "lift": 1.4
+            },
+            "alpha": {
+              "flagged": 17.02,
+              "precision": 4.57,
+              "recall": 15.62,
+              "lift": 0.92
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 7.27,
+              "precision": 2.57,
+              "recall": 3.75,
+              "lift": 0.52
+            },
+            "min": {
+              "flagged": 22.17,
+              "precision": 5.47,
+              "recall": 24.38,
+              "lift": 1.1
+            },
+            "last": {
+              "flagged": 4.57,
+              "precision": 6.12,
+              "recall": 5.62,
+              "lift": 1.23
+            },
+            "alpha": {
+              "flagged": 7.27,
+              "precision": 2.14,
+              "recall": 3.12,
+              "lift": 0.43
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 2.94,
+              "precision": 1.59,
+              "recall": 0.94,
+              "lift": 0.32
+            },
+            "min": {
+              "flagged": 16.4,
+              "precision": 5.41,
+              "recall": 17.81,
+              "lift": 1.09
+            },
+            "last": {
+              "flagged": 2.77,
+              "precision": 7.3,
+              "recall": 4.06,
+              "lift": 1.47
+            },
+            "alpha": {
+              "flagged": 3.05,
+              "precision": 1.02,
+              "recall": 0.62,
+              "lift": 0.2
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 12.43,
+            "precision": 5.88,
+            "recall": 14.69,
+            "lift": 1.18
+          },
+          "r20": {
+            "flagged": 22.37,
+            "precision": 7.37,
+            "recall": 33.12,
+            "lift": 1.48
+          }
+        },
+        "ci95": {
+          "low": 0.644,
+          "high": 0.6848
+        },
+        "termWords": {
+          "n": 0
+        },
+        "clip": {
+          "n": 356,
+          "withWrong": 176,
+          "aurocMinAlpha": 0.58
+        },
+        "hintAdded": 0,
+        "hintKept": 0
+      }
+    },
+    "review": {
+      "plain": {
+        "clips": 26,
+        "refWords": 735,
+        "replace": 79,
+        "delete": 11,
+        "insert": 9,
+        "wer": 13.47,
+        "hypWords": 719,
+        "wrong": 88,
+        "wrongRate": 12.24,
+        "auroc": {
+          "mean": 0.7728,
+          "min": 0.7558,
+          "last": 0.6968,
+          "alpha": 0.784
+        },
+        "median": {
+          "mean": {
+            "correct": -0.061,
+            "wrong": -0.382
+          },
+          "min": {
+            "correct": -0.135,
+            "wrong": -0.805
+          },
+          "last": {
+            "correct": -0.021,
+            "wrong": -0.223
+          },
+          "alpha": {
+            "correct": -0.036,
+            "wrong": -0.347
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.01,
+              "precision": 13.89,
+              "recall": 5.68,
+              "lift": 1.13
+            },
+            "min": {
+              "flagged": 5.01,
+              "precision": 11.11,
+              "recall": 4.55,
+              "lift": 0.91
+            },
+            "last": {
+              "flagged": 5.01,
+              "precision": 13.89,
+              "recall": 5.68,
+              "lift": 1.13
+            },
+            "alpha": {
+              "flagged": 5.01,
+              "precision": 13.89,
+              "recall": 5.68,
+              "lift": 1.13
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.01,
+              "precision": 18.06,
+              "recall": 14.77,
+              "lift": 1.48
+            },
+            "min": {
+              "flagged": 10.01,
+              "precision": 13.89,
+              "recall": 11.36,
+              "lift": 1.13
+            },
+            "last": {
+              "flagged": 10.01,
+              "precision": 19.44,
+              "recall": 15.91,
+              "lift": 1.59
+            },
+            "alpha": {
+              "flagged": 10.01,
+              "precision": 18.06,
+              "recall": 14.77,
+              "lift": 1.48
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.03,
+              "precision": 25.69,
+              "recall": 42.05,
+              "lift": 2.1
+            },
+            "min": {
+              "flagged": 20.03,
+              "precision": 22.22,
+              "recall": 36.36,
+              "lift": 1.82
+            },
+            "last": {
+              "flagged": 20.03,
+              "precision": 23.61,
+              "recall": 38.64,
+              "lift": 1.93
+            },
+            "alpha": {
+              "flagged": 20.03,
+              "precision": 26.39,
+              "recall": 43.18,
+              "lift": 2.16
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 19.05,
+              "precision": 24.09,
+              "recall": 37.5,
+              "lift": 1.97
+            },
+            "min": {
+              "flagged": 35.61,
+              "precision": 25.39,
+              "recall": 73.86,
+              "lift": 2.07
+            },
+            "last": {
+              "flagged": 18.78,
+              "precision": 23.7,
+              "recall": 36.36,
+              "lift": 1.94
+            },
+            "alpha": {
+              "flagged": 16.97,
+              "precision": 25.41,
+              "recall": 35.23,
+              "lift": 2.08
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 9.04,
+              "precision": 15.38,
+              "recall": 11.36,
+              "lift": 1.26
+            },
+            "min": {
+              "flagged": 20.45,
+              "precision": 23.13,
+              "recall": 38.64,
+              "lift": 1.89
+            },
+            "last": {
+              "flagged": 7.37,
+              "precision": 20.75,
+              "recall": 12.5,
+              "lift": 1.7
+            },
+            "alpha": {
+              "flagged": 8.48,
+              "precision": 16.39,
+              "recall": 11.36,
+              "lift": 1.34
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 3.2,
+              "precision": 13.04,
+              "recall": 3.41,
+              "lift": 1.07
+            },
+            "min": {
+              "flagged": 11.4,
+              "precision": 13.41,
+              "recall": 12.5,
+              "lift": 1.1
+            },
+            "last": {
+              "flagged": 3.06,
+              "precision": 9.09,
+              "recall": 2.27,
+              "lift": 0.74
+            },
+            "alpha": {
+              "flagged": 3.34,
+              "precision": 16.67,
+              "recall": 4.55,
+              "lift": 1.36
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 1.67,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "min": {
+              "flagged": 7.51,
+              "precision": 9.26,
+              "recall": 5.68,
+              "lift": 0.76
+            },
+            "last": {
+              "flagged": 1.53,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "alpha": {
+              "flagged": 1.81,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 11.68,
+            "precision": 26.19,
+            "recall": 25.0,
+            "lift": 2.14
+          },
+          "r20": {
+            "flagged": 21.56,
+            "precision": 27.74,
+            "recall": 48.86,
+            "lift": 2.27
+          }
+        },
+        "ci95": {
+          "low": 0.7269,
+          "high": 0.8266
+        },
+        "termWords": {
+          "n": 26,
+          "wrong": 3,
+          "auroc": {
+            "mean": 0.5942,
+            "min": 0.4638,
+            "last": 0.2609,
+            "alpha": 0.6232
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 38.46,
+                "precision": 20.0,
+                "recall": 66.67,
+                "lift": 1.73
+              },
+              "min": {
+                "flagged": 76.92,
+                "precision": 10.0,
+                "recall": 66.67,
+                "lift": 0.87
+              },
+              "last": {
+                "flagged": 26.92,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 30.77,
+                "precision": 25.0,
+                "recall": 66.67,
+                "lift": 2.17
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 26.92,
+                "precision": 14.29,
+                "recall": 33.33,
+                "lift": 1.24
+              },
+              "min": {
+                "flagged": 61.54,
+                "precision": 12.5,
+                "recall": 66.67,
+                "lift": 1.08
+              },
+              "last": {
+                "flagged": 3.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 23.08,
+                "precision": 16.67,
+                "recall": 33.33,
+                "lift": 1.44
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 34.62,
+                "precision": 11.11,
+                "recall": 33.33,
+                "lift": 0.96
+              },
+              "last": {
+                "flagged": 3.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 26.92,
+                "precision": 14.29,
+                "recall": 33.33,
+                "lift": 1.24
+              },
+              "last": {
+                "flagged": 3.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 26,
+          "withWrong": 22,
+          "aurocMinAlpha": 0.5227
+        }
+      },
+      "hints": {
+        "clips": 26,
+        "refWords": 735,
+        "replace": 64,
+        "delete": 11,
+        "insert": 10,
+        "wer": 11.56,
+        "hypWords": 710,
+        "wrong": 73,
+        "wrongRate": 10.28,
+        "auroc": {
+          "mean": 0.7626,
+          "min": 0.7572,
+          "last": 0.665,
+          "alpha": 0.7748
+        },
+        "median": {
+          "mean": {
+            "correct": -0.09,
+            "wrong": -0.492
+          },
+          "min": {
+            "correct": -0.18,
+            "wrong": -1.072
+          },
+          "last": {
+            "correct": -0.025,
+            "wrong": -0.199
+          },
+          "alpha": {
+            "correct": -0.05,
+            "wrong": -0.48
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.07,
+              "precision": 19.44,
+              "recall": 9.59,
+              "lift": 1.89
+            },
+            "min": {
+              "flagged": 5.07,
+              "precision": 19.44,
+              "recall": 9.59,
+              "lift": 1.89
+            },
+            "last": {
+              "flagged": 5.07,
+              "precision": 16.67,
+              "recall": 8.22,
+              "lift": 1.62
+            },
+            "alpha": {
+              "flagged": 5.07,
+              "precision": 19.44,
+              "recall": 9.59,
+              "lift": 1.89
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 23.94,
+              "recall": 23.29,
+              "lift": 2.33
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 19.72,
+              "recall": 19.18,
+              "lift": 1.92
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 15.49,
+              "recall": 15.07,
+              "lift": 1.51
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 25.35,
+              "recall": 24.66,
+              "lift": 2.47
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 20.42,
+              "recall": 39.73,
+              "lift": 1.99
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 22.54,
+              "recall": 43.84,
+              "lift": 2.19
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 16.2,
+              "recall": 31.51,
+              "lift": 1.58
+            },
+            "alpha": {
+              "flagged": 20.0,
+              "precision": 22.54,
+              "recall": 43.84,
+              "lift": 2.19
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 22.96,
+              "precision": 22.09,
+              "recall": 49.32,
+              "lift": 2.15
+            },
+            "min": {
+              "flagged": 40.28,
+              "precision": 19.93,
+              "recall": 78.08,
+              "lift": 1.94
+            },
+            "last": {
+              "flagged": 20.56,
+              "precision": 16.44,
+              "recall": 32.88,
+              "lift": 1.6
+            },
+            "alpha": {
+              "flagged": 20.85,
+              "precision": 22.97,
+              "recall": 46.58,
+              "lift": 2.23
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 12.54,
+              "precision": 21.35,
+              "recall": 26.03,
+              "lift": 2.08
+            },
+            "min": {
+              "flagged": 25.07,
+              "precision": 21.35,
+              "recall": 52.05,
+              "lift": 2.08
+            },
+            "last": {
+              "flagged": 9.3,
+              "precision": 16.67,
+              "recall": 15.07,
+              "lift": 1.62
+            },
+            "alpha": {
+              "flagged": 11.69,
+              "precision": 22.89,
+              "recall": 26.03,
+              "lift": 2.23
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 3.1,
+              "precision": 22.73,
+              "recall": 6.85,
+              "lift": 2.21
+            },
+            "min": {
+              "flagged": 14.51,
+              "precision": 20.39,
+              "recall": 28.77,
+              "lift": 1.98
+            },
+            "last": {
+              "flagged": 2.82,
+              "precision": 20.0,
+              "recall": 5.48,
+              "lift": 1.95
+            },
+            "alpha": {
+              "flagged": 3.66,
+              "precision": 23.08,
+              "recall": 8.22,
+              "lift": 2.25
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 1.55,
+              "precision": 9.09,
+              "recall": 1.37,
+              "lift": 0.88
+            },
+            "min": {
+              "flagged": 10.28,
+              "precision": 20.55,
+              "recall": 20.55,
+              "lift": 2.0
+            },
+            "last": {
+              "flagged": 1.55,
+              "precision": 27.27,
+              "recall": 4.11,
+              "lift": 2.65
+            },
+            "alpha": {
+              "flagged": 1.55,
+              "precision": 9.09,
+              "recall": 1.37,
+              "lift": 0.88
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 11.69,
+            "precision": 21.69,
+            "recall": 24.66,
+            "lift": 2.11
+          },
+          "r20": {
+            "flagged": 21.41,
+            "precision": 25.0,
+            "recall": 52.05,
+            "lift": 2.43
+          }
+        },
+        "ci95": {
+          "low": 0.7287,
+          "high": 0.8168
+        },
+        "termWords": {
+          "n": 74,
+          "wrong": 22,
+          "auroc": {
+            "mean": 0.5612,
+            "min": 0.5122,
+            "last": 0.4712,
+            "alpha": 0.6058
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 71.62,
+                "precision": 33.96,
+                "recall": 81.82,
+                "lift": 1.14
+              },
+              "min": {
+                "flagged": 94.59,
+                "precision": 31.43,
+                "recall": 100.0,
+                "lift": 1.06
+              },
+              "last": {
+                "flagged": 40.54,
+                "precision": 33.33,
+                "recall": 45.45,
+                "lift": 1.12
+              },
+              "alpha": {
+                "flagged": 62.16,
+                "precision": 36.96,
+                "recall": 77.27,
+                "lift": 1.24
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 33.78,
+                "precision": 32.0,
+                "recall": 36.36,
+                "lift": 1.08
+              },
+              "min": {
+                "flagged": 87.84,
+                "precision": 30.77,
+                "recall": 90.91,
+                "lift": 1.03
+              },
+              "last": {
+                "flagged": 22.97,
+                "precision": 29.41,
+                "recall": 22.73,
+                "lift": 0.99
+              },
+              "alpha": {
+                "flagged": 29.73,
+                "precision": 36.36,
+                "recall": 36.36,
+                "lift": 1.22
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 4.05,
+                "precision": 33.33,
+                "recall": 4.55,
+                "lift": 1.12
+              },
+              "min": {
+                "flagged": 54.05,
+                "precision": 32.5,
+                "recall": 59.09,
+                "lift": 1.09
+              },
+              "last": {
+                "flagged": 5.41,
+                "precision": 75.0,
+                "recall": 13.64,
+                "lift": 2.52
+              },
+              "alpha": {
+                "flagged": 9.46,
+                "precision": 14.29,
+                "recall": 4.55,
+                "lift": 0.48
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 33.78,
+                "precision": 28.0,
+                "recall": 31.82,
+                "lift": 0.94
+              },
+              "last": {
+                "flagged": 2.7,
+                "precision": 100.0,
+                "recall": 9.09,
+                "lift": 3.36
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 26,
+          "withWrong": 24,
+          "aurocMinAlpha": 0.4375
+        },
+        "hintAdded": 54,
+        "hintKept": 30
+      }
+    },
+    "terms": {
+      "plain": {
+        "clips": 54,
+        "refWords": 76,
+        "replace": 41,
+        "delete": 3,
+        "insert": 9,
+        "wer": 69.74,
+        "hypWords": 80,
+        "wrong": 48,
+        "wrongRate": 60.0,
+        "auroc": {
+          "mean": 0.5527,
+          "min": 0.5026,
+          "last": 0.5397,
+          "alpha": 0.5951
+        },
+        "median": {
+          "mean": {
+            "correct": -0.634,
+            "wrong": -0.674
+          },
+          "min": {
+            "correct": -1.83,
+            "wrong": -1.649
+          },
+          "last": {
+            "correct": -0.834,
+            "wrong": -0.754
+          },
+          "alpha": {
+            "correct": -0.386,
+            "wrong": -0.552
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 8.33,
+              "lift": 1.67
+            },
+            "min": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 8.33,
+              "lift": 1.67
+            },
+            "last": {
+              "flagged": 5.0,
+              "precision": 75.0,
+              "recall": 6.25,
+              "lift": 1.25
+            },
+            "alpha": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 8.33,
+              "lift": 1.67
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 87.5,
+              "recall": 14.58,
+              "lift": 1.46
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 75.0,
+              "recall": 12.5,
+              "lift": 1.25
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 62.5,
+              "recall": 10.42,
+              "lift": 1.04
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 75.0,
+              "recall": 12.5,
+              "lift": 1.25
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 81.25,
+              "recall": 27.08,
+              "lift": 1.35
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 68.75,
+              "recall": 22.92,
+              "lift": 1.15
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 62.5,
+              "recall": 20.83,
+              "lift": 1.04
+            },
+            "alpha": {
+              "flagged": 20.0,
+              "precision": 81.25,
+              "recall": 27.08,
+              "lift": 1.35
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 61.25,
+              "precision": 61.22,
+              "recall": 62.5,
+              "lift": 1.02
+            },
+            "min": {
+              "flagged": 82.5,
+              "precision": 59.09,
+              "recall": 81.25,
+              "lift": 0.98
+            },
+            "last": {
+              "flagged": 57.5,
+              "precision": 60.87,
+              "recall": 58.33,
+              "lift": 1.01
+            },
+            "alpha": {
+              "flagged": 48.75,
+              "precision": 64.1,
+              "recall": 52.08,
+              "lift": 1.07
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 36.25,
+              "precision": 72.41,
+              "recall": 43.75,
+              "lift": 1.21
+            },
+            "min": {
+              "flagged": 68.75,
+              "precision": 58.18,
+              "recall": 66.67,
+              "lift": 0.97
+            },
+            "last": {
+              "flagged": 45.0,
+              "precision": 61.11,
+              "recall": 45.83,
+              "lift": 1.02
+            },
+            "alpha": {
+              "flagged": 28.75,
+              "precision": 73.91,
+              "recall": 35.42,
+              "lift": 1.23
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 13.75,
+              "precision": 72.73,
+              "recall": 16.67,
+              "lift": 1.21
+            },
+            "min": {
+              "flagged": 46.25,
+              "precision": 59.46,
+              "recall": 45.83,
+              "lift": 0.99
+            },
+            "last": {
+              "flagged": 27.5,
+              "precision": 59.09,
+              "recall": 27.08,
+              "lift": 0.98
+            },
+            "alpha": {
+              "flagged": 11.25,
+              "precision": 77.78,
+              "recall": 14.58,
+              "lift": 1.3
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 8.33,
+              "lift": 1.67
+            },
+            "min": {
+              "flagged": 32.5,
+              "precision": 61.54,
+              "recall": 33.33,
+              "lift": 1.03
+            },
+            "last": {
+              "flagged": 15.0,
+              "precision": 66.67,
+              "recall": 16.67,
+              "lift": 1.11
+            },
+            "alpha": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 8.33,
+              "lift": 1.67
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 67.5,
+            "precision": 62.96,
+            "recall": 70.83,
+            "lift": 1.05
+          },
+          "r20": {
+            "flagged": 67.5,
+            "precision": 62.96,
+            "recall": 70.83,
+            "lift": 1.05
+          }
+        },
+        "ci95": {
+          "low": 0.4671,
+          "high": 0.7276
+        },
+        "termWords": {
+          "n": 16,
+          "wrong": 2,
+          "auroc": {
+            "mean": 0.1786,
+            "min": 0.2143,
+            "last": 0.1429,
+            "alpha": 0.3571
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 68.75,
+                "precision": 9.09,
+                "recall": 50.0,
+                "lift": 0.73
+              },
+              "min": {
+                "flagged": 81.25,
+                "precision": 7.69,
+                "recall": 50.0,
+                "lift": 0.62
+              },
+              "last": {
+                "flagged": 56.25,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 50.0,
+                "precision": 12.5,
+                "recall": 50.0,
+                "lift": 1.0
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 25.0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 81.25,
+                "precision": 7.69,
+                "recall": 50.0,
+                "lift": 0.62
+              },
+              "last": {
+                "flagged": 50.0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 18.75,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 12.5,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 56.25,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 37.5,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 6.25,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 37.5,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 18.75,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 54,
+          "withWrong": 41,
+          "aurocMinAlpha": 0.6285
+        }
+      },
+      "hints": {
+        "clips": 54,
+        "refWords": 76,
+        "replace": 23,
+        "delete": 3,
+        "insert": 5,
+        "wer": 40.79,
+        "hypWords": 70,
+        "wrong": 27,
+        "wrongRate": 38.57,
+        "auroc": {
+          "mean": 0.3798,
+          "min": 0.3127,
+          "last": 0.5039,
+          "alpha": 0.3928
+        },
+        "median": {
+          "mean": {
+            "correct": -1.326,
+            "wrong": -0.727
+          },
+          "min": {
+            "correct": -3.154,
+            "wrong": -1.556
+          },
+          "last": {
+            "correct": -1.08,
+            "wrong": -0.606
+          },
+          "alpha": {
+            "correct": -1.008,
+            "wrong": -0.741
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.71,
+              "precision": 75.0,
+              "recall": 11.11,
+              "lift": 1.94
+            },
+            "min": {
+              "flagged": 5.71,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "last": {
+              "flagged": 5.71,
+              "precision": 50.0,
+              "recall": 7.41,
+              "lift": 1.3
+            },
+            "alpha": {
+              "flagged": 5.71,
+              "precision": 50.0,
+              "recall": 7.41,
+              "lift": 1.3
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 42.86,
+              "recall": 11.11,
+              "lift": 1.11
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 28.57,
+              "recall": 7.41,
+              "lift": 0.74
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 57.14,
+              "recall": 14.81,
+              "lift": 1.48
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 28.57,
+              "recall": 7.41,
+              "lift": 0.74
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 42.86,
+              "recall": 22.22,
+              "lift": 1.11
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 28.57,
+              "recall": 14.81,
+              "lift": 0.74
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 42.86,
+              "recall": 22.22,
+              "lift": 1.11
+            },
+            "alpha": {
+              "flagged": 20.0,
+              "precision": 28.57,
+              "recall": 14.81,
+              "lift": 0.74
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 77.14,
+              "precision": 33.33,
+              "recall": 66.67,
+              "lift": 0.86
+            },
+            "min": {
+              "flagged": 87.14,
+              "precision": 36.07,
+              "recall": 81.48,
+              "lift": 0.94
+            },
+            "last": {
+              "flagged": 60.0,
+              "precision": 33.33,
+              "recall": 51.85,
+              "lift": 0.86
+            },
+            "alpha": {
+              "flagged": 71.43,
+              "precision": 34.0,
+              "recall": 62.96,
+              "lift": 0.88
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 48.57,
+              "precision": 26.47,
+              "recall": 33.33,
+              "lift": 0.69
+            },
+            "min": {
+              "flagged": 82.86,
+              "precision": 32.76,
+              "recall": 70.37,
+              "lift": 0.85
+            },
+            "last": {
+              "flagged": 48.57,
+              "precision": 29.41,
+              "recall": 37.04,
+              "lift": 0.76
+            },
+            "alpha": {
+              "flagged": 42.86,
+              "precision": 26.67,
+              "recall": 29.63,
+              "lift": 0.69
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 14.29,
+              "precision": 40.0,
+              "recall": 14.81,
+              "lift": 1.04
+            },
+            "min": {
+              "flagged": 60.0,
+              "precision": 23.81,
+              "recall": 37.04,
+              "lift": 0.62
+            },
+            "last": {
+              "flagged": 22.86,
+              "precision": 37.5,
+              "recall": 22.22,
+              "lift": 0.97
+            },
+            "alpha": {
+              "flagged": 12.86,
+              "precision": 22.22,
+              "recall": 7.41,
+              "lift": 0.58
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 4.29,
+              "precision": 100.0,
+              "recall": 11.11,
+              "lift": 2.59
+            },
+            "min": {
+              "flagged": 42.86,
+              "precision": 23.33,
+              "recall": 25.93,
+              "lift": 0.6
+            },
+            "last": {
+              "flagged": 11.43,
+              "precision": 50.0,
+              "recall": 14.81,
+              "lift": 1.3
+            },
+            "alpha": {
+              "flagged": 4.29,
+              "precision": 66.67,
+              "recall": 7.41,
+              "lift": 1.73
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 77.14,
+            "precision": 37.04,
+            "recall": 74.07,
+            "lift": 0.96
+          },
+          "r20": {
+            "flagged": 77.14,
+            "precision": 37.04,
+            "recall": 74.07,
+            "lift": 0.96
+          }
+        },
+        "ci95": {
+          "low": 0.2764,
+          "high": 0.5288
+        },
+        "termWords": {
+          "n": 39,
+          "wrong": 4,
+          "auroc": {
+            "mean": 0.1786,
+            "min": 0.1,
+            "last": 0.2286,
+            "alpha": 0.2714
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 87.18,
+                "precision": 8.82,
+                "recall": 75.0,
+                "lift": 0.86
+              },
+              "min": {
+                "flagged": 94.87,
+                "precision": 8.11,
+                "recall": 75.0,
+                "lift": 0.79
+              },
+              "last": {
+                "flagged": 69.23,
+                "precision": 3.7,
+                "recall": 25.0,
+                "lift": 0.36
+              },
+              "alpha": {
+                "flagged": 82.05,
+                "precision": 9.38,
+                "recall": 75.0,
+                "lift": 0.91
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 61.54,
+                "precision": 4.17,
+                "recall": 25.0,
+                "lift": 0.41
+              },
+              "min": {
+                "flagged": 94.87,
+                "precision": 8.11,
+                "recall": 75.0,
+                "lift": 0.79
+              },
+              "last": {
+                "flagged": 56.41,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 53.85,
+                "precision": 4.76,
+                "recall": 25.0,
+                "lift": 0.46
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 12.82,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 74.36,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 20.51,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 15.38,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 53.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 10.26,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 2.56,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 54,
+          "withWrong": 23,
+          "aurocMinAlpha": 0.4572
+        },
+        "hintAdded": 24,
+        "hintKept": 22
+      }
+    }
+  },
+  "v1": {
+    "fleurs": {
+      "plain": {
+        "clips": 356,
+        "refWords": 6501,
+        "replace": 318,
+        "delete": 51,
+        "insert": 24,
+        "wer": 6.05,
+        "hypWords": 6430,
+        "wrong": 337,
+        "wrongRate": 5.24,
+        "auroc": {
+          "mean": 0.6611,
+          "min": 0.665,
+          "last": 0.6631,
+          "alpha": 0.6672
+        },
+        "median": {
+          "mean": {
+            "correct": -0.066,
+            "wrong": -0.303
+          },
+          "min": {
+            "correct": -0.149,
+            "wrong": -0.774
+          },
+          "last": {
+            "correct": -0.006,
+            "wrong": -0.095
+          },
+          "alpha": {
+            "correct": -0.039,
+            "wrong": -0.294
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.01,
+              "precision": 1.55,
+              "recall": 1.48,
+              "lift": 0.3
+            },
+            "min": {
+              "flagged": 5.01,
+              "precision": 3.42,
+              "recall": 3.26,
+              "lift": 0.65
+            },
+            "last": {
+              "flagged": 5.01,
+              "precision": 6.83,
+              "recall": 6.53,
+              "lift": 1.3
+            },
+            "alpha": {
+              "flagged": 5.01,
+              "precision": 1.55,
+              "recall": 1.48,
+              "lift": 0.3
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 2.33,
+              "recall": 4.45,
+              "lift": 0.44
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 4.35,
+              "recall": 8.31,
+              "lift": 0.83
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 7.15,
+              "recall": 13.65,
+              "lift": 1.36
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 2.33,
+              "recall": 4.45,
+              "lift": 0.44
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 5.75,
+              "recall": 21.96,
+              "lift": 1.1
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 5.52,
+              "recall": 21.07,
+              "lift": 1.05
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 8.32,
+              "recall": 31.75,
+              "lift": 1.59
+            },
+            "alpha": {
+              "flagged": 20.02,
+              "precision": 5.21,
+              "recall": 19.88,
+              "lift": 0.99
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 27.0,
+              "precision": 6.45,
+              "recall": 33.23,
+              "lift": 1.23
+            },
+            "min": {
+              "flagged": 39.25,
+              "precision": 8.44,
+              "recall": 63.2,
+              "lift": 1.61
+            },
+            "last": {
+              "flagged": 14.43,
+              "precision": 7.87,
+              "recall": 21.66,
+              "lift": 1.5
+            },
+            "alpha": {
+              "flagged": 25.47,
+              "precision": 6.59,
+              "recall": 32.05,
+              "lift": 1.26
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 17.11,
+              "precision": 5.45,
+              "recall": 17.8,
+              "lift": 1.04
+            },
+            "min": {
+              "flagged": 30.39,
+              "precision": 7.32,
+              "recall": 42.43,
+              "lift": 1.4
+            },
+            "last": {
+              "flagged": 8.38,
+              "precision": 7.05,
+              "recall": 11.28,
+              "lift": 1.35
+            },
+            "alpha": {
+              "flagged": 16.73,
+              "precision": 4.83,
+              "recall": 15.43,
+              "lift": 0.92
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 6.87,
+              "precision": 1.58,
+              "recall": 2.08,
+              "lift": 0.3
+            },
+            "min": {
+              "flagged": 22.13,
+              "precision": 5.62,
+              "recall": 23.74,
+              "lift": 1.07
+            },
+            "last": {
+              "flagged": 4.18,
+              "precision": 7.06,
+              "recall": 5.64,
+              "lift": 1.35
+            },
+            "alpha": {
+              "flagged": 7.08,
+              "precision": 1.76,
+              "recall": 2.37,
+              "lift": 0.34
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 2.85,
+              "precision": 1.09,
+              "recall": 0.59,
+              "lift": 0.21
+            },
+            "min": {
+              "flagged": 16.28,
+              "precision": 4.78,
+              "recall": 14.84,
+              "lift": 0.91
+            },
+            "last": {
+              "flagged": 2.69,
+              "precision": 6.36,
+              "recall": 3.26,
+              "lift": 1.21
+            },
+            "alpha": {
+              "flagged": 2.97,
+              "precision": 0.52,
+              "recall": 0.3,
+              "lift": 0.1
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 12.44,
+            "precision": 6.12,
+            "recall": 14.54,
+            "lift": 1.17
+          },
+          "r20": {
+            "flagged": 22.36,
+            "precision": 7.23,
+            "recall": 30.86,
+            "lift": 1.38
+          }
+        },
+        "ci95": {
+          "low": 0.6442,
+          "high": 0.6899
+        },
+        "termWords": {
+          "n": 0
+        },
+        "clip": {
+          "n": 356,
+          "withWrong": 185,
+          "aurocMinAlpha": 0.5644
+        }
+      },
+      "hints": {
+        "clips": 356,
+        "refWords": 6501,
+        "replace": 310,
+        "delete": 53,
+        "insert": 21,
+        "wer": 5.91,
+        "hypWords": 6426,
+        "wrong": 327,
+        "wrongRate": 5.09,
+        "auroc": {
+          "mean": 0.6597,
+          "min": 0.6636,
+          "last": 0.6659,
+          "alpha": 0.6693
+        },
+        "median": {
+          "mean": {
+            "correct": -0.066,
+            "wrong": -0.278
+          },
+          "min": {
+            "correct": -0.151,
+            "wrong": -0.715
+          },
+          "last": {
+            "correct": -0.006,
+            "wrong": -0.098
+          },
+          "alpha": {
+            "correct": -0.039,
+            "wrong": -0.255
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.01,
+              "precision": 2.17,
+              "recall": 2.14,
+              "lift": 0.43
+            },
+            "min": {
+              "flagged": 5.01,
+              "precision": 3.11,
+              "recall": 3.06,
+              "lift": 0.61
+            },
+            "last": {
+              "flagged": 5.01,
+              "precision": 6.21,
+              "recall": 6.12,
+              "lift": 1.22
+            },
+            "alpha": {
+              "flagged": 5.01,
+              "precision": 2.17,
+              "recall": 2.14,
+              "lift": 0.43
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.01,
+              "precision": 3.11,
+              "recall": 6.12,
+              "lift": 0.61
+            },
+            "min": {
+              "flagged": 10.01,
+              "precision": 4.35,
+              "recall": 8.56,
+              "lift": 0.85
+            },
+            "last": {
+              "flagged": 10.01,
+              "precision": 7.31,
+              "recall": 14.37,
+              "lift": 1.44
+            },
+            "alpha": {
+              "flagged": 10.01,
+              "precision": 3.11,
+              "recall": 6.12,
+              "lift": 0.61
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.01,
+              "precision": 5.68,
+              "recall": 22.32,
+              "lift": 1.12
+            },
+            "min": {
+              "flagged": 20.01,
+              "precision": 5.44,
+              "recall": 21.41,
+              "lift": 1.07
+            },
+            "last": {
+              "flagged": 20.01,
+              "precision": 8.09,
+              "recall": 31.8,
+              "lift": 1.59
+            },
+            "alpha": {
+              "flagged": 20.01,
+              "precision": 5.52,
+              "recall": 21.71,
+              "lift": 1.08
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 27.06,
+              "precision": 6.21,
+              "recall": 33.03,
+              "lift": 1.22
+            },
+            "min": {
+              "flagged": 39.15,
+              "precision": 7.99,
+              "recall": 61.47,
+              "lift": 1.57
+            },
+            "last": {
+              "flagged": 14.57,
+              "precision": 7.59,
+              "recall": 21.71,
+              "lift": 1.49
+            },
+            "alpha": {
+              "flagged": 25.27,
+              "precision": 6.4,
+              "recall": 31.8,
+              "lift": 1.26
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 17.27,
+              "precision": 5.59,
+              "recall": 18.96,
+              "lift": 1.1
+            },
+            "min": {
+              "flagged": 30.31,
+              "precision": 6.67,
+              "recall": 39.76,
+              "lift": 1.31
+            },
+            "last": {
+              "flagged": 8.43,
+              "precision": 6.83,
+              "recall": 11.31,
+              "lift": 1.34
+            },
+            "alpha": {
+              "flagged": 16.6,
+              "precision": 5.15,
+              "recall": 16.82,
+              "lift": 1.01
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 6.72,
+              "precision": 2.31,
+              "recall": 3.06,
+              "lift": 0.45
+            },
+            "min": {
+              "flagged": 21.86,
+              "precision": 5.55,
+              "recall": 23.85,
+              "lift": 1.09
+            },
+            "last": {
+              "flagged": 4.17,
+              "precision": 5.6,
+              "recall": 4.59,
+              "lift": 1.1
+            },
+            "alpha": {
+              "flagged": 6.82,
+              "precision": 2.28,
+              "recall": 3.06,
+              "lift": 0.45
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 2.71,
+              "precision": 1.15,
+              "recall": 0.61,
+              "lift": 0.23
+            },
+            "min": {
+              "flagged": 16.01,
+              "precision": 4.96,
+              "recall": 15.6,
+              "lift": 0.97
+            },
+            "last": {
+              "flagged": 2.69,
+              "precision": 6.36,
+              "recall": 3.36,
+              "lift": 1.25
+            },
+            "alpha": {
+              "flagged": 2.77,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 12.43,
+            "precision": 6.13,
+            "recall": 14.98,
+            "lift": 1.2
+          },
+          "r20": {
+            "flagged": 22.36,
+            "precision": 6.96,
+            "recall": 30.58,
+            "lift": 1.37
+          }
+        },
+        "ci95": {
+          "low": 0.6456,
+          "high": 0.6934
+        },
+        "termWords": {
+          "n": 0
+        },
+        "clip": {
+          "n": 356,
+          "withWrong": 185,
+          "aurocMinAlpha": 0.5515
+        },
+        "hintAdded": 0,
+        "hintKept": 0
+      }
+    },
+    "review": {
+      "plain": {
+        "clips": 26,
+        "refWords": 735,
+        "replace": 75,
+        "delete": 15,
+        "insert": 9,
+        "wer": 13.47,
+        "hypWords": 714,
+        "wrong": 84,
+        "wrongRate": 11.76,
+        "auroc": {
+          "mean": 0.7882,
+          "min": 0.7785,
+          "last": 0.7071,
+          "alpha": 0.8034
+        },
+        "median": {
+          "mean": {
+            "correct": -0.063,
+            "wrong": -0.436
+          },
+          "min": {
+            "correct": -0.122,
+            "wrong": -0.879
+          },
+          "last": {
+            "correct": -0.019,
+            "wrong": -0.308
+          },
+          "alpha": {
+            "correct": -0.038,
+            "wrong": -0.381
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.04,
+              "precision": 19.44,
+              "recall": 8.33,
+              "lift": 1.65
+            },
+            "min": {
+              "flagged": 5.04,
+              "precision": 13.89,
+              "recall": 5.95,
+              "lift": 1.18
+            },
+            "last": {
+              "flagged": 5.04,
+              "precision": 19.44,
+              "recall": 8.33,
+              "lift": 1.65
+            },
+            "alpha": {
+              "flagged": 5.04,
+              "precision": 19.44,
+              "recall": 8.33,
+              "lift": 1.65
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.08,
+              "precision": 26.39,
+              "recall": 22.62,
+              "lift": 2.24
+            },
+            "min": {
+              "flagged": 10.08,
+              "precision": 20.83,
+              "recall": 17.86,
+              "lift": 1.77
+            },
+            "last": {
+              "flagged": 10.08,
+              "precision": 25.0,
+              "recall": 21.43,
+              "lift": 2.13
+            },
+            "alpha": {
+              "flagged": 10.08,
+              "precision": 27.78,
+              "recall": 23.81,
+              "lift": 2.36
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.03,
+              "precision": 30.07,
+              "recall": 51.19,
+              "lift": 2.56
+            },
+            "min": {
+              "flagged": 20.03,
+              "precision": 29.37,
+              "recall": 50.0,
+              "lift": 2.5
+            },
+            "last": {
+              "flagged": 20.03,
+              "precision": 23.08,
+              "recall": 39.29,
+              "lift": 1.96
+            },
+            "alpha": {
+              "flagged": 20.03,
+              "precision": 30.07,
+              "recall": 51.19,
+              "lift": 2.56
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 15.97,
+              "precision": 29.82,
+              "recall": 40.48,
+              "lift": 2.54
+            },
+            "min": {
+              "flagged": 33.33,
+              "precision": 26.05,
+              "recall": 73.81,
+              "lift": 2.22
+            },
+            "last": {
+              "flagged": 18.35,
+              "precision": 23.66,
+              "recall": 36.9,
+              "lift": 2.01
+            },
+            "alpha": {
+              "flagged": 14.71,
+              "precision": 32.38,
+              "recall": 40.48,
+              "lift": 2.75
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 6.86,
+              "precision": 20.41,
+              "recall": 11.9,
+              "lift": 1.74
+            },
+            "min": {
+              "flagged": 18.21,
+              "precision": 28.46,
+              "recall": 44.05,
+              "lift": 2.42
+            },
+            "last": {
+              "flagged": 6.86,
+              "precision": 22.45,
+              "recall": 13.1,
+              "lift": 1.91
+            },
+            "alpha": {
+              "flagged": 6.3,
+              "precision": 17.78,
+              "recall": 9.52,
+              "lift": 1.51
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 2.8,
+              "precision": 15.0,
+              "recall": 3.57,
+              "lift": 1.28
+            },
+            "min": {
+              "flagged": 9.94,
+              "precision": 21.13,
+              "recall": 17.86,
+              "lift": 1.8
+            },
+            "last": {
+              "flagged": 2.38,
+              "precision": 17.65,
+              "recall": 3.57,
+              "lift": 1.5
+            },
+            "alpha": {
+              "flagged": 2.8,
+              "precision": 15.0,
+              "recall": 3.57,
+              "lift": 1.28
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 0.7,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "min": {
+              "flagged": 5.74,
+              "precision": 14.63,
+              "recall": 7.14,
+              "lift": 1.24
+            },
+            "last": {
+              "flagged": 0.98,
+              "precision": 14.29,
+              "recall": 1.19,
+              "lift": 1.22
+            },
+            "alpha": {
+              "flagged": 1.12,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 11.48,
+            "precision": 28.05,
+            "recall": 27.38,
+            "lift": 2.39
+          },
+          "r20": {
+            "flagged": 21.57,
+            "precision": 31.17,
+            "recall": 57.14,
+            "lift": 2.65
+          }
+        },
+        "ci95": {
+          "low": 0.7522,
+          "high": 0.8448
+        },
+        "termWords": {
+          "n": 24,
+          "wrong": 2,
+          "auroc": {
+            "mean": 0.5,
+            "min": 0.4773,
+            "last": 0.4091,
+            "alpha": 0.5909
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 16.67,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 58.33,
+                "precision": 7.14,
+                "recall": 50.0,
+                "lift": 0.86
+              },
+              "last": {
+                "flagged": 25.0,
+                "precision": 16.67,
+                "recall": 50.0,
+                "lift": 2.0
+              },
+              "alpha": {
+                "flagged": 20.83,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 41.67,
+                "precision": 10.0,
+                "recall": 50.0,
+                "lift": 1.2
+              },
+              "last": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 20.83,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 4.17,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 8.33,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 26,
+          "withWrong": 22,
+          "aurocMinAlpha": 0.5114
+        }
+      },
+      "hints": {
+        "clips": 26,
+        "refWords": 735,
+        "replace": 65,
+        "delete": 15,
+        "insert": 9,
+        "wer": 12.11,
+        "hypWords": 706,
+        "wrong": 73,
+        "wrongRate": 10.34,
+        "auroc": {
+          "mean": 0.7727,
+          "min": 0.7665,
+          "last": 0.6208,
+          "alpha": 0.7858
+        },
+        "median": {
+          "mean": {
+            "correct": -0.085,
+            "wrong": -0.523
+          },
+          "min": {
+            "correct": -0.18,
+            "wrong": -1.164
+          },
+          "last": {
+            "correct": -0.023,
+            "wrong": -0.174
+          },
+          "alpha": {
+            "correct": -0.048,
+            "wrong": -0.471
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.1,
+              "precision": 16.67,
+              "recall": 8.22,
+              "lift": 1.61
+            },
+            "min": {
+              "flagged": 5.1,
+              "precision": 22.22,
+              "recall": 10.96,
+              "lift": 2.15
+            },
+            "last": {
+              "flagged": 5.1,
+              "precision": 13.89,
+              "recall": 6.85,
+              "lift": 1.34
+            },
+            "alpha": {
+              "flagged": 5.1,
+              "precision": 16.67,
+              "recall": 8.22,
+              "lift": 1.61
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.06,
+              "precision": 23.94,
+              "recall": 23.29,
+              "lift": 2.32
+            },
+            "min": {
+              "flagged": 10.06,
+              "precision": 21.13,
+              "recall": 20.55,
+              "lift": 2.04
+            },
+            "last": {
+              "flagged": 10.06,
+              "precision": 16.9,
+              "recall": 16.44,
+              "lift": 1.63
+            },
+            "alpha": {
+              "flagged": 10.06,
+              "precision": 25.35,
+              "recall": 24.66,
+              "lift": 2.45
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.11,
+              "precision": 24.65,
+              "recall": 47.95,
+              "lift": 2.38
+            },
+            "min": {
+              "flagged": 20.11,
+              "precision": 23.24,
+              "recall": 45.21,
+              "lift": 2.25
+            },
+            "last": {
+              "flagged": 20.11,
+              "precision": 13.38,
+              "recall": 26.03,
+              "lift": 1.29
+            },
+            "alpha": {
+              "flagged": 20.11,
+              "precision": 24.65,
+              "recall": 47.95,
+              "lift": 2.38
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 22.38,
+              "precision": 24.05,
+              "recall": 52.05,
+              "lift": 2.33
+            },
+            "min": {
+              "flagged": 38.81,
+              "precision": 20.44,
+              "recall": 76.71,
+              "lift": 1.98
+            },
+            "last": {
+              "flagged": 21.25,
+              "precision": 13.33,
+              "recall": 27.4,
+              "lift": 1.29
+            },
+            "alpha": {
+              "flagged": 20.11,
+              "precision": 24.65,
+              "recall": 47.95,
+              "lift": 2.38
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 12.32,
+              "precision": 27.59,
+              "recall": 32.88,
+              "lift": 2.67
+            },
+            "min": {
+              "flagged": 24.79,
+              "precision": 24.57,
+              "recall": 58.9,
+              "lift": 2.38
+            },
+            "last": {
+              "flagged": 9.63,
+              "precision": 17.65,
+              "recall": 16.44,
+              "lift": 1.71
+            },
+            "alpha": {
+              "flagged": 11.76,
+              "precision": 30.12,
+              "recall": 34.25,
+              "lift": 2.91
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 2.83,
+              "precision": 20.0,
+              "recall": 5.48,
+              "lift": 1.93
+            },
+            "min": {
+              "flagged": 15.44,
+              "precision": 22.02,
+              "recall": 32.88,
+              "lift": 2.13
+            },
+            "last": {
+              "flagged": 2.69,
+              "precision": 10.53,
+              "recall": 2.74,
+              "lift": 1.02
+            },
+            "alpha": {
+              "flagged": 2.97,
+              "precision": 14.29,
+              "recall": 4.11,
+              "lift": 1.38
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 1.42,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "min": {
+              "flagged": 9.49,
+              "precision": 19.4,
+              "recall": 17.81,
+              "lift": 1.88
+            },
+            "last": {
+              "flagged": 1.56,
+              "precision": 9.09,
+              "recall": 1.37,
+              "lift": 0.88
+            },
+            "alpha": {
+              "flagged": 1.42,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 11.61,
+            "precision": 25.61,
+            "recall": 28.77,
+            "lift": 2.48
+          },
+          "r20": {
+            "flagged": 21.53,
+            "precision": 25.0,
+            "recall": 52.05,
+            "lift": 2.42
+          }
+        },
+        "ci95": {
+          "low": 0.7299,
+          "high": 0.8243
+        },
+        "termWords": {
+          "n": 75,
+          "wrong": 22,
+          "auroc": {
+            "mean": 0.5738,
+            "min": 0.4897,
+            "last": 0.4074,
+            "alpha": 0.6081
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 72.0,
+                "precision": 31.48,
+                "recall": 77.27,
+                "lift": 1.07
+              },
+              "min": {
+                "flagged": 96.0,
+                "precision": 29.17,
+                "recall": 95.45,
+                "lift": 0.99
+              },
+              "last": {
+                "flagged": 42.67,
+                "precision": 21.88,
+                "recall": 31.82,
+                "lift": 0.75
+              },
+              "alpha": {
+                "flagged": 69.33,
+                "precision": 32.69,
+                "recall": 77.27,
+                "lift": 1.11
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 42.67,
+                "precision": 37.5,
+                "recall": 54.55,
+                "lift": 1.28
+              },
+              "min": {
+                "flagged": 85.33,
+                "precision": 31.25,
+                "recall": 90.91,
+                "lift": 1.07
+              },
+              "last": {
+                "flagged": 21.33,
+                "precision": 25.0,
+                "recall": 18.18,
+                "lift": 0.85
+              },
+              "alpha": {
+                "flagged": 41.33,
+                "precision": 45.16,
+                "recall": 63.64,
+                "lift": 1.54
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 5.33,
+                "precision": 25.0,
+                "recall": 4.55,
+                "lift": 0.85
+              },
+              "min": {
+                "flagged": 60.0,
+                "precision": 28.89,
+                "recall": 59.09,
+                "lift": 0.98
+              },
+              "last": {
+                "flagged": 4.0,
+                "precision": 33.33,
+                "recall": 4.55,
+                "lift": 1.14
+              },
+              "alpha": {
+                "flagged": 5.33,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 1.33,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 33.33,
+                "precision": 28.0,
+                "recall": 31.82,
+                "lift": 0.95
+              },
+              "last": {
+                "flagged": 2.67,
+                "precision": 50.0,
+                "recall": 4.55,
+                "lift": 1.7
+              },
+              "alpha": {
+                "flagged": 1.33,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 26,
+          "withWrong": 23,
+          "aurocMinAlpha": 0.4203
+        },
+        "hintAdded": 57,
+        "hintKept": 32
+      }
+    },
+    "terms": {
+      "plain": {
+        "clips": 54,
+        "refWords": 76,
+        "replace": 44,
+        "delete": 3,
+        "insert": 9,
+        "wer": 73.68,
+        "hypWords": 80,
+        "wrong": 52,
+        "wrongRate": 65.0,
+        "auroc": {
+          "mean": 0.557,
+          "min": 0.5254,
+          "last": 0.5117,
+          "alpha": 0.6312
+        },
+        "median": {
+          "mean": {
+            "correct": -0.58,
+            "wrong": -0.719
+          },
+          "min": {
+            "correct": -1.666,
+            "wrong": -1.447
+          },
+          "last": {
+            "correct": -1.011,
+            "wrong": -0.678
+          },
+          "alpha": {
+            "correct": -0.329,
+            "wrong": -0.624
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 7.69,
+              "lift": 1.54
+            },
+            "min": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 7.69,
+              "lift": 1.54
+            },
+            "last": {
+              "flagged": 5.0,
+              "precision": 75.0,
+              "recall": 5.77,
+              "lift": 1.15
+            },
+            "alpha": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 7.69,
+              "lift": 1.54
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 10.0,
+              "precision": 87.5,
+              "recall": 13.46,
+              "lift": 1.35
+            },
+            "min": {
+              "flagged": 10.0,
+              "precision": 87.5,
+              "recall": 13.46,
+              "lift": 1.35
+            },
+            "last": {
+              "flagged": 10.0,
+              "precision": 75.0,
+              "recall": 11.54,
+              "lift": 1.15
+            },
+            "alpha": {
+              "flagged": 10.0,
+              "precision": 87.5,
+              "recall": 13.46,
+              "lift": 1.35
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 20.0,
+              "precision": 75.0,
+              "recall": 23.08,
+              "lift": 1.15
+            },
+            "min": {
+              "flagged": 20.0,
+              "precision": 68.75,
+              "recall": 21.15,
+              "lift": 1.06
+            },
+            "last": {
+              "flagged": 20.0,
+              "precision": 62.5,
+              "recall": 19.23,
+              "lift": 0.96
+            },
+            "alpha": {
+              "flagged": 20.0,
+              "precision": 75.0,
+              "recall": 23.08,
+              "lift": 1.15
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 61.25,
+              "precision": 69.39,
+              "recall": 65.38,
+              "lift": 1.07
+            },
+            "min": {
+              "flagged": 83.75,
+              "precision": 64.18,
+              "recall": 82.69,
+              "lift": 0.99
+            },
+            "last": {
+              "flagged": 63.75,
+              "precision": 64.71,
+              "recall": 63.46,
+              "lift": 1.0
+            },
+            "alpha": {
+              "flagged": 46.25,
+              "precision": 78.38,
+              "recall": 55.77,
+              "lift": 1.21
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 38.75,
+              "precision": 74.19,
+              "recall": 44.23,
+              "lift": 1.14
+            },
+            "min": {
+              "flagged": 63.75,
+              "precision": 64.71,
+              "recall": 63.46,
+              "lift": 1.0
+            },
+            "last": {
+              "flagged": 43.75,
+              "precision": 60.0,
+              "recall": 40.38,
+              "lift": 0.92
+            },
+            "alpha": {
+              "flagged": 33.75,
+              "precision": 77.78,
+              "recall": 40.38,
+              "lift": 1.2
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 18.75,
+              "precision": 73.33,
+              "recall": 21.15,
+              "lift": 1.13
+            },
+            "min": {
+              "flagged": 43.75,
+              "precision": 65.71,
+              "recall": 44.23,
+              "lift": 1.01
+            },
+            "last": {
+              "flagged": 30.0,
+              "precision": 66.67,
+              "recall": 30.77,
+              "lift": 1.03
+            },
+            "alpha": {
+              "flagged": 16.25,
+              "precision": 76.92,
+              "recall": 19.23,
+              "lift": 1.18
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 6.25,
+              "precision": 100.0,
+              "recall": 9.62,
+              "lift": 1.54
+            },
+            "min": {
+              "flagged": 27.5,
+              "precision": 63.64,
+              "recall": 26.92,
+              "lift": 0.98
+            },
+            "last": {
+              "flagged": 11.25,
+              "precision": 66.67,
+              "recall": 11.54,
+              "lift": 1.03
+            },
+            "alpha": {
+              "flagged": 5.0,
+              "precision": 100.0,
+              "recall": 7.69,
+              "lift": 1.54
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 67.5,
+            "precision": 74.07,
+            "recall": 76.92,
+            "lift": 1.14
+          },
+          "r20": {
+            "flagged": 67.5,
+            "precision": 74.07,
+            "recall": 76.92,
+            "lift": 1.14
+          }
+        },
+        "ci95": {
+          "low": 0.4962,
+          "high": 0.768
+        },
+        "termWords": {
+          "n": 13,
+          "wrong": 2,
+          "auroc": {
+            "mean": 0.2273,
+            "min": 0.2273,
+            "last": 0.2273,
+            "alpha": 0.3636
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 69.23,
+                "precision": 11.11,
+                "recall": 50.0,
+                "lift": 0.72
+              },
+              "min": {
+                "flagged": 84.62,
+                "precision": 9.09,
+                "recall": 50.0,
+                "lift": 0.59
+              },
+              "last": {
+                "flagged": 61.54,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 46.15,
+                "precision": 16.67,
+                "recall": 50.0,
+                "lift": 1.08
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 38.46,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 76.92,
+                "precision": 10.0,
+                "recall": 50.0,
+                "lift": 0.65
+              },
+              "last": {
+                "flagged": 53.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 30.77,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 23.08,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 53.85,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 38.46,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 15.38,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 38.46,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 15.38,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 54,
+          "withWrong": 43,
+          "aurocMinAlpha": 0.5814
+        }
+      },
+      "hints": {
+        "clips": 54,
+        "refWords": 76,
+        "replace": 26,
+        "delete": 3,
+        "insert": 5,
+        "wer": 44.74,
+        "hypWords": 71,
+        "wrong": 30,
+        "wrongRate": 42.25,
+        "auroc": {
+          "mean": 0.4366,
+          "min": 0.387,
+          "last": 0.487,
+          "alpha": 0.4659
+        },
+        "median": {
+          "mean": {
+            "correct": -1.014,
+            "wrong": -0.709
+          },
+          "min": {
+            "correct": -2.382,
+            "wrong": -1.758
+          },
+          "last": {
+            "correct": -1.033,
+            "wrong": -0.625
+          },
+          "alpha": {
+            "correct": -0.82,
+            "wrong": -0.691
+          }
+        },
+        "atFlagRate": {
+          "r5": {
+            "mean": {
+              "flagged": 5.63,
+              "precision": 100.0,
+              "recall": 13.33,
+              "lift": 2.37
+            },
+            "min": {
+              "flagged": 5.63,
+              "precision": 25.0,
+              "recall": 3.33,
+              "lift": 0.59
+            },
+            "last": {
+              "flagged": 5.63,
+              "precision": 75.0,
+              "recall": 10.0,
+              "lift": 1.78
+            },
+            "alpha": {
+              "flagged": 5.63,
+              "precision": 75.0,
+              "recall": 10.0,
+              "lift": 1.78
+            }
+          },
+          "r10": {
+            "mean": {
+              "flagged": 11.27,
+              "precision": 62.5,
+              "recall": 16.67,
+              "lift": 1.48
+            },
+            "min": {
+              "flagged": 11.27,
+              "precision": 50.0,
+              "recall": 13.33,
+              "lift": 1.18
+            },
+            "last": {
+              "flagged": 11.27,
+              "precision": 50.0,
+              "recall": 13.33,
+              "lift": 1.18
+            },
+            "alpha": {
+              "flagged": 11.27,
+              "precision": 62.5,
+              "recall": 16.67,
+              "lift": 1.48
+            }
+          },
+          "r20": {
+            "mean": {
+              "flagged": 21.13,
+              "precision": 46.67,
+              "recall": 23.33,
+              "lift": 1.1
+            },
+            "min": {
+              "flagged": 21.13,
+              "precision": 40.0,
+              "recall": 20.0,
+              "lift": 0.95
+            },
+            "last": {
+              "flagged": 21.13,
+              "precision": 46.67,
+              "recall": 23.33,
+              "lift": 1.1
+            },
+            "alpha": {
+              "flagged": 21.13,
+              "precision": 40.0,
+              "recall": 20.0,
+              "lift": 0.95
+            }
+          }
+        },
+        "atThreshold": {
+          "t0_5": {
+            "mean": {
+              "flagged": 70.42,
+              "precision": 38.0,
+              "recall": 63.33,
+              "lift": 0.9
+            },
+            "min": {
+              "flagged": 88.73,
+              "precision": 39.68,
+              "recall": 83.33,
+              "lift": 0.94
+            },
+            "last": {
+              "flagged": 63.38,
+              "precision": 37.78,
+              "recall": 56.67,
+              "lift": 0.89
+            },
+            "alpha": {
+              "flagged": 64.79,
+              "precision": 39.13,
+              "recall": 60.0,
+              "lift": 0.93
+            }
+          },
+          "t1": {
+            "mean": {
+              "flagged": 49.3,
+              "precision": 34.29,
+              "recall": 40.0,
+              "lift": 0.81
+            },
+            "min": {
+              "flagged": 77.46,
+              "precision": 36.36,
+              "recall": 66.67,
+              "lift": 0.86
+            },
+            "last": {
+              "flagged": 45.07,
+              "precision": 34.38,
+              "recall": 36.67,
+              "lift": 0.81
+            },
+            "alpha": {
+              "flagged": 38.03,
+              "precision": 37.04,
+              "recall": 33.33,
+              "lift": 0.88
+            }
+          },
+          "t2": {
+            "mean": {
+              "flagged": 15.49,
+              "precision": 45.45,
+              "recall": 16.67,
+              "lift": 1.08
+            },
+            "min": {
+              "flagged": 53.52,
+              "precision": 31.58,
+              "recall": 40.0,
+              "lift": 0.75
+            },
+            "last": {
+              "flagged": 25.35,
+              "precision": 44.44,
+              "recall": 26.67,
+              "lift": 1.05
+            },
+            "alpha": {
+              "flagged": 14.08,
+              "precision": 50.0,
+              "recall": 16.67,
+              "lift": 1.18
+            }
+          },
+          "t3": {
+            "mean": {
+              "flagged": 5.63,
+              "precision": 100.0,
+              "recall": 13.33,
+              "lift": 2.37
+            },
+            "min": {
+              "flagged": 40.85,
+              "precision": 31.03,
+              "recall": 30.0,
+              "lift": 0.73
+            },
+            "last": {
+              "flagged": 12.68,
+              "precision": 44.44,
+              "recall": 13.33,
+              "lift": 1.05
+            },
+            "alpha": {
+              "flagged": 5.63,
+              "precision": 75.0,
+              "recall": 10.0,
+              "lift": 1.78
+            }
+          }
+        },
+        "perClip": {
+          "r10": {
+            "flagged": 76.06,
+            "precision": 42.59,
+            "recall": 76.67,
+            "lift": 1.01
+          },
+          "r20": {
+            "flagged": 76.06,
+            "precision": 42.59,
+            "recall": 76.67,
+            "lift": 1.01
+          }
+        },
+        "ci95": {
+          "low": 0.3363,
+          "high": 0.6116
+        },
+        "termWords": {
+          "n": 36,
+          "wrong": 4,
+          "auroc": {
+            "mean": 0.2891,
+            "min": 0.2031,
+            "last": 0.2812,
+            "alpha": 0.3906
+          },
+          "atThreshold": {
+            "t0_5": {
+              "mean": {
+                "flagged": 83.33,
+                "precision": 10.0,
+                "recall": 75.0,
+                "lift": 0.9
+              },
+              "min": {
+                "flagged": 94.44,
+                "precision": 8.82,
+                "recall": 75.0,
+                "lift": 0.79
+              },
+              "last": {
+                "flagged": 72.22,
+                "precision": 3.85,
+                "recall": 25.0,
+                "lift": 0.35
+              },
+              "alpha": {
+                "flagged": 75.0,
+                "precision": 11.11,
+                "recall": 75.0,
+                "lift": 1.0
+              }
+            },
+            "t1": {
+              "mean": {
+                "flagged": 61.11,
+                "precision": 4.55,
+                "recall": 25.0,
+                "lift": 0.41
+              },
+              "min": {
+                "flagged": 91.67,
+                "precision": 9.09,
+                "recall": 75.0,
+                "lift": 0.82
+              },
+              "last": {
+                "flagged": 52.78,
+                "precision": 5.26,
+                "recall": 25.0,
+                "lift": 0.47
+              },
+              "alpha": {
+                "flagged": 47.22,
+                "precision": 5.88,
+                "recall": 25.0,
+                "lift": 0.53
+              }
+            },
+            "t2": {
+              "mean": {
+                "flagged": 16.67,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 66.67,
+                "precision": 4.17,
+                "recall": 25.0,
+                "lift": 0.38
+              },
+              "last": {
+                "flagged": 22.22,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 13.89,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            },
+            "t3": {
+              "mean": {
+                "flagged": 0.0,
+                "recall": 0.0
+              },
+              "min": {
+                "flagged": 50.0,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "last": {
+                "flagged": 13.89,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "alpha": {
+                "flagged": 2.78,
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        "clip": {
+          "n": 54,
+          "withWrong": 26,
+          "aurocMinAlpha": 0.4423
+        },
+        "hintAdded": 23,
+        "hintKept": 21
+      }
+    }
+  }
+}
